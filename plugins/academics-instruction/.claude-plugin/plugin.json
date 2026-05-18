@@ -1,0 +1,13 @@
+{
+  "name": "academics-instruction",
+  "description": "Claude skills for academics and instruction. Curriculum adoption narratives, assessment-results explainers, PD plans, instructional coaching feedback, MTSS/RTI narratives.",
+  "version": "1.0.0",
+  "author": {
+    "name": "WhitegloveAI",
+    "email": "skills@whitegloveai.com",
+    "url": "https://whitegloveai.com"
+  },
+  "homepage": "https://whitegloveai.com/govhub",
+  "repository": "https://github.com/whitegloveai/claude-skills-k12",
+  "license": "MIT"
+}

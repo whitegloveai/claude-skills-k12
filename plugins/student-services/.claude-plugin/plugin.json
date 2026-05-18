@@ -1,0 +1,13 @@
+{
+  "name": "student-services",
+  "description": "Claude skills for student services in K-12 school districts. Discipline due process, conduct letters, McKinney-Vento eligibility, Title IX intake, 504 plans, attendance interventions, threat assessment. Federally aligned with Goss v. Lopez, 42 U.S.C. § 11431 et seq., 20 U.S.C. § 1681, 29 U.S.C. § 794.",
+  "version": "1.0.0",
+  "author": {
+    "name": "WhitegloveAI",
+    "email": "skills@whitegloveai.com",
+    "url": "https://whitegloveai.com"
+  },
+  "homepage": "https://whitegloveai.com/govhub",
+  "repository": "https://github.com/whitegloveai/claude-skills-k12",
+  "license": "MIT"
+}

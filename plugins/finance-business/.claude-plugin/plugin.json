@@ -1,0 +1,13 @@
+{
+  "name": "finance-business",
+  "description": "Claude skills for district finance and business operations. Budget narratives, tax-rate notices, bond communications, RFPs, transparency reports, audit responses.",
+  "version": "1.0.0",
+  "author": {
+    "name": "WhitegloveAI",
+    "email": "skills@whitegloveai.com",
+    "url": "https://whitegloveai.com"
+  },
+  "homepage": "https://whitegloveai.com/govhub",
+  "repository": "https://github.com/whitegloveai/claude-skills-k12",
+  "license": "MIT"
+}

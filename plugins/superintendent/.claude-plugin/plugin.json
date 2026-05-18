@@ -1,0 +1,13 @@
+{
+  "name": "superintendent",
+  "description": "Claude skills for the superintendent's office. Weather closure messages, community letters, cabinet briefings, state-of-the-district narratives, crisis comms scripts.",
+  "version": "1.0.0",
+  "author": {
+    "name": "WhitegloveAI",
+    "email": "skills@whitegloveai.com",
+    "url": "https://whitegloveai.com"
+  },
+  "homepage": "https://whitegloveai.com/govhub",
+  "repository": "https://github.com/whitegloveai/claude-skills-k12",
+  "license": "MIT"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "operations",
+  "description": "Claude skills for district operations. Transportation route justifications, child nutrition narratives, facilities condition reports, EOC emergency operations messages, work order summaries.",
+  "version": "1.0.0",
+  "author": {
+    "name": "WhitegloveAI",
+    "email": "skills@whitegloveai.com",
+    "url": "https://whitegloveai.com"
+  },
+  "homepage": "https://whitegloveai.com/govhub",
+  "repository": "https://github.com/whitegloveai/claude-skills-k12",
+  "license": "MIT"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "technology",
+  "description": "Claude skills for district technology and data privacy. AI acceptable use policies, COPPA/FERPA vendor reviews, ed-tech security questionnaires, cybersecurity incident classification, 1:1 device policies, E-Rate Form 470/471. FERPA-safe, COPPA-aware.",
+  "version": "1.0.0",
+  "author": {
+    "name": "WhitegloveAI",
+    "email": "skills@whitegloveai.com",
+    "url": "https://whitegloveai.com"
+  },
+  "homepage": "https://whitegloveai.com/govhub",
+  "repository": "https://github.com/whitegloveai/claude-skills-k12",
+  "license": "MIT"
+}

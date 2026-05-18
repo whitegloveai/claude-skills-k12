@@ -1,0 +1,13 @@
+{
+  "name": "board-ops",
+  "description": "Claude skills for school board operations. Agendas, minutes, board packets, resolutions, policy update tracking, public comment summarization. Open Meetings Act aware.",
+  "version": "1.0.0",
+  "author": {
+    "name": "WhitegloveAI",
+    "email": "skills@whitegloveai.com",
+    "url": "https://whitegloveai.com"
+  },
+  "homepage": "https://whitegloveai.com/govhub",
+  "repository": "https://github.com/whitegloveai/claude-skills-k12",
+  "license": "MIT"
+}

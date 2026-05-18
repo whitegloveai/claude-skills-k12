@@ -1,0 +1,13 @@
+{
+  "name": "hr-personnel",
+  "description": "Claude skills for district HR and personnel. Job descriptions, evaluation narratives, employee handbook updates, grievance responses, ADA accommodation letters. ADA Title I and Title II aware.",
+  "version": "1.0.0",
+  "author": {
+    "name": "WhitegloveAI",
+    "email": "skills@whitegloveai.com",
+    "url": "https://whitegloveai.com"
+  },
+  "homepage": "https://whitegloveai.com/govhub",
+  "repository": "https://github.com/whitegloveai/claude-skills-k12",
+  "license": "MIT"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "special-education",
+  "description": "Claude skills for special education in K-12 school districts. IEP prep and review, evaluation summaries, Prior Written Notices, manifestation determinations, transition plans, progress monitoring. IDEA Part B aligned with 34 C.F.R. Part 300; FERPA-safe.",
+  "version": "1.0.0",
+  "author": {
+    "name": "WhitegloveAI",
+    "email": "skills@whitegloveai.com",
+    "url": "https://whitegloveai.com"
+  },
+  "homepage": "https://whitegloveai.com/govhub",
+  "repository": "https://github.com/whitegloveai/claude-skills-k12",
+  "license": "MIT"
+}

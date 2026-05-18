@@ -1,0 +1,131 @@
+{
+  "name": "whitegloveai-k12",
+  "owner": {
+    "name": "WhitegloveAI",
+    "email": "skills@whitegloveai.com",
+    "url": "https://whitegloveai.com"
+  },
+  "metadata": {
+    "description": "Free, open-source Claude Skills for K-12 school district work. Federally aligned with FERPA, IDEA, Section 504, Title IX, Title VI. Maintained by WhitegloveAI.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "special-education",
+      "source": "./plugins/special-education",
+      "description": "Special education workflows: IEP meeting prep, PWN drafts, evaluation summaries, manifestation determination, transition planning, progress monitoring.",
+      "version": "1.0.0",
+      "category": "k-12-education",
+      "tags": ["special-education", "idea", "iep", "ferpa", "pwn"],
+      "license": "MIT"
+    },
+    {
+      "name": "student-services",
+      "source": "./plugins/student-services",
+      "description": "Student services: discipline due process, conduct letters, McKinney-Vento eligibility, Title IX intake, 504 plans, attendance, threat assessment.",
+      "version": "1.0.0",
+      "category": "k-12-education",
+      "tags": ["student-services", "discipline", "title-ix", "504", "mckinney-vento"],
+      "license": "MIT"
+    },
+    {
+      "name": "board-ops",
+      "source": "./plugins/board-ops",
+      "description": "School board operations: agendas, minutes, board packets, resolutions, policy updates, public comment summarization.",
+      "version": "1.0.0",
+      "category": "k-12-education",
+      "tags": ["board", "agenda", "minutes", "resolution", "policy"],
+      "license": "MIT"
+    },
+    {
+      "name": "superintendent",
+      "source": "./plugins/superintendent",
+      "description": "Superintendent's office: weather closure messages, community letters, cabinet briefings, state-of-the-district narratives, crisis comms scripts.",
+      "version": "1.0.0",
+      "category": "k-12-education",
+      "tags": ["superintendent", "executive", "community", "crisis-comms"],
+      "license": "MIT"
+    },
+    {
+      "name": "federal-programs",
+      "source": "./plugins/federal-programs",
+      "description": "Federal programs: Title I narratives, ESSER justifications, Perkins applications, monitoring responses, consolidated applications, set-aside justifications.",
+      "version": "1.0.0",
+      "category": "k-12-education",
+      "tags": ["federal-programs", "title-i", "esser", "perkins", "audit"],
+      "license": "MIT"
+    },
+    {
+      "name": "finance-business",
+      "source": "./plugins/finance-business",
+      "description": "District finance and business operations: budget narratives, tax rate notices, bond communications, RFPs, transparency reports, audit responses.",
+      "version": "1.0.0",
+      "category": "k-12-education",
+      "tags": ["finance", "budget", "bond", "procurement", "audit"],
+      "license": "MIT"
+    },
+    {
+      "name": "hr-personnel",
+      "source": "./plugins/hr-personnel",
+      "description": "District HR: teacher job descriptions, evaluation narratives, employee handbook updates, grievance responses, ADA accommodations.",
+      "version": "1.0.0",
+      "category": "k-12-education",
+      "tags": ["hr", "personnel", "ada", "grievance", "handbook"],
+      "license": "MIT"
+    },
+    {
+      "name": "communications",
+      "source": "./plugins/communications",
+      "description": "District communications: press releases, parent newsletters, district-voice social media, talking points, crisis comms templates.",
+      "version": "1.0.0",
+      "category": "k-12-education",
+      "tags": ["communications", "pio", "press", "crisis-comms"],
+      "license": "MIT"
+    },
+    {
+      "name": "academics-instruction",
+      "source": "./plugins/academics-instruction",
+      "description": "Academics and instruction: curriculum adoption memos, assessment-results explainers, PD plans, coaching feedback, MTSS/RTI narratives.",
+      "version": "1.0.0",
+      "category": "k-12-education",
+      "tags": ["academics", "curriculum", "assessment", "mtss", "rti"],
+      "license": "MIT"
+    },
+    {
+      "name": "technology",
+      "source": "./plugins/technology",
+      "description": "District technology and data privacy: AI AUPs, COPPA/FERPA vendor reviews, ed-tech questionnaires, incident classification, 1:1 device policies, E-Rate.",
+      "version": "1.0.0",
+      "category": "k-12-education",
+      "tags": ["technology", "ai-governance", "coppa", "ferpa", "e-rate"],
+      "license": "MIT"
+    },
+    {
+      "name": "family-engagement",
+      "source": "./plugins/family-engagement",
+      "description": "Family engagement: parent meeting summaries, translation requests under Title VI, family survey analysis, volunteer recognition.",
+      "version": "1.0.0",
+      "category": "k-12-education",
+      "tags": ["family-engagement", "title-vi", "translation", "volunteers"],
+      "license": "MIT"
+    },
+    {
+      "name": "operations",
+      "source": "./plugins/operations",
+      "description": "District operations: transportation route justifications, nutrition narratives, facilities reports, emergency operations messages, work orders.",
+      "version": "1.0.0",
+      "category": "k-12-education",
+      "tags": ["operations", "transportation", "nutrition", "facilities", "emergency"],
+      "license": "MIT"
+    },
+    {
+      "name": "athletics-extracurricular",
+      "source": "./plugins/athletics-extracurricular",
+      "description": "Athletics and extracurriculars: coach and sponsor recognition, activity-fund justifications, season-start parent meeting scripts.",
+      "version": "1.0.0",
+      "category": "k-12-education",
+      "tags": ["athletics", "extracurricular", "activity-fund", "uil"],
+      "license": "MIT"
+    }
+  ]
+}
