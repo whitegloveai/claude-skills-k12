@@ -1,0 +1,1050 @@
+{
+  "marketplace": "whitegloveai-k12",
+  "version": "1.0.0",
+  "install_marketplace": "/plugin marketplace add whitegloveai/claude-skills-k12",
+  "repo_url": "https://github.com/whitegloveai/claude-skills-k12",
+  "plugin_count": 13,
+  "skill_count": 70,
+  "plugins": [
+    {
+      "name": "special-education",
+      "display_name": "Special Education",
+      "description": "Claude skills for special education in K-12 school districts. Built for special education directors, case managers, diagnosticians, LSSPs, speech-language pathologists, and IEP team members who carry the procedural-safeguards weight of IDEA Part B. Output here is paralegal-grade drafting; special education leadership and district counsel review everything before it leaves the office.",
+      "install_command": "/plugin install special-education@whitegloveai-k12",
+      "skill_count": 7,
+      "icon": "special-education",
+      "skills": [
+        {
+          "name": "evaluation-report-summarizer",
+          "display_name": "Evaluation Report Summarizer",
+          "description": "Summarizes a Full Individual Evaluation (FIE) or re-evaluation report into a one-to-two page plain-language briefing for the IEP team and the family, organized by evaluation domain with assessment results, eligibility implications, and key recommendations. Use when the diagnostician's evaluation has been finalized and the team and family need a digestible summary in advance of the eligibility or annual IEP meeting.",
+          "when_to_use_summary": [
+            "The FIE for [student] just came back. Summarize for the family's pre-read.",
+            "Re-evaluation finalized. Build the one-pager for the eligibility meeting.",
+            "I need a parent-friendly summary of the psychological evaluation."
+          ],
+          "slash_command": "/evaluation-report-summarizer",
+          "skill_md_path": "plugins/special-education/skills/evaluation-report-summarizer/SKILL.md",
+          "example_path": "plugins/special-education/skills/evaluation-report-summarizer/examples/fie-summary-pine-ridge.md"
+        },
+        {
+          "name": "iep-meeting-prep",
+          "display_name": "Iep Meeting Prep",
+          "description": "Drafts the agenda, required-attendee roster, parent prep packet, and team prep notes for an IEP team meeting under 34 C.F.R. § 300.321 and § 300.322. Use when a case manager or special education coordinator is preparing for an annual IEP, transfer IEP, addendum, ARD, eligibility, manifestation determination, or dismissal meeting and needs a single packet that confirms required attendees, parent notice, and the substantive agenda.",
+          "when_to_use_summary": [
+            "Annual IEP for [student] is two weeks out. Prep the packet.",
+            "Transfer IEP coming in from another district. Help me build the meeting prep.",
+            "Addendum IEP to add OT. Build the prep packet."
+          ],
+          "slash_command": "/iep-meeting-prep",
+          "skill_md_path": "plugins/special-education/skills/iep-meeting-prep/SKILL.md",
+          "example_path": "plugins/special-education/skills/iep-meeting-prep/examples/annual-iep-prep-packet.md"
+        },
+        {
+          "name": "iep-narrative-reviewer",
+          "display_name": "Iep Narrative Reviewer",
+          "description": "Reviews a draft IEP for legal sufficiency under 34 C.F.R. § 300.320, checking that present-levels statements, measurable annual goals, special education and related services, accommodations, LRE statement, and state-assessment participation decisions meet IDEA Part B content requirements. Use when special education leadership, the diagnostician, or the case manager needs a pre-meeting QA pass on a draft IEP before the team finalizes.",
+          "when_to_use_summary": [
+            "Run a sufficiency check on this draft IEP before tomorrow's meeting.",
+            "QA my present levels and goals before I send the draft home.",
+            "Are these goals measurable? Walk them."
+          ],
+          "slash_command": "/iep-narrative-reviewer",
+          "skill_md_path": "plugins/special-education/skills/iep-narrative-reviewer/SKILL.md",
+          "example_path": "plugins/special-education/skills/iep-narrative-reviewer/examples/annual-iep-review.md"
+        },
+        {
+          "name": "manifestation-determination-helper",
+          "display_name": "Manifestation Determination Helper",
+          "description": "Structures a manifestation determination review (MDR) under 34 C.F.R. § 300.530(e) determining whether a student's conduct subject to a disciplinary change of placement was caused by, or had a direct and substantial relationship to, the student's disability, or was the direct result of the LEA's failure to implement the IEP. Use when a student with a disability has been recommended for a disciplinary placement change exceeding 10 cumulative school days and the manifestation review must be convened within 10 school days.",
+          "when_to_use_summary": [
+            "Student with IEP recommended for DAEP placement (16 school days). Convene the manifestation review.",
+            "Cumulative removals reached 11 school days. Build the manifestation meeting packet.",
+            "We need to make the manifestation determination by Friday. Walk the team through."
+          ],
+          "slash_command": "/manifestation-determination-helper",
+          "skill_md_path": "plugins/special-education/skills/manifestation-determination-helper/SKILL.md",
+          "example_path": "plugins/special-education/skills/manifestation-determination-helper/examples/manifestation-review-fight.md"
+        },
+        {
+          "name": "prior-written-notice-drafter",
+          "display_name": "Prior Written Notice Drafter",
+          "description": "Drafts a Prior Written Notice (PWN) under 34 C.F.R. § 300.503 documenting a proposed or refused action that initiates or changes identification, evaluation, educational placement, or the provision of FAPE. Use when the IEP team has reached a decision that triggers PWN — proposing or refusing to initiate or change evaluation, identification, placement, or FAPE — and the case manager needs to capture the required content for the parents.",
+          "when_to_use_summary": [
+            "Draft the PWN for the IEP team decision to add OT.",
+            "We declined the parent request for an FBA. Draft the PWN.",
+            "Initial evaluation consent — draft the PWN proposing evaluation."
+          ],
+          "slash_command": "/prior-written-notice-drafter",
+          "skill_md_path": "plugins/special-education/skills/prior-written-notice-drafter/SKILL.md",
+          "example_path": "plugins/special-education/skills/prior-written-notice-drafter/examples/pwn-decline-fba.md"
+        },
+        {
+          "name": "progress-monitoring-narrative",
+          "display_name": "Progress Monitoring Narrative",
+          "description": "Drafts the periodic progress-on-goals narrative required under 34 C.F.R. § 300.320(a)(3) reporting the student's progress toward each annual IEP goal and whether the progress is sufficient to enable achievement of the goal by year-end. Use at each grading period or other interval specified in the IEP to produce the family-facing progress report.",
+          "when_to_use_summary": [
+            "End of Q1 — draft the progress report on [student]'s IEP goals.",
+            "Mid-year IEP progress narrative. I have the data; write the narrative.",
+            "Build the progress reports for my caseload this grading period."
+          ],
+          "slash_command": "/progress-monitoring-narrative",
+          "skill_md_path": "plugins/special-education/skills/progress-monitoring-narrative/SKILL.md",
+          "example_path": "plugins/special-education/skills/progress-monitoring-narrative/examples/q1-progress-report.md"
+        },
+        {
+          "name": "transition-plan-drafter",
+          "display_name": "Transition Plan Drafter",
+          "description": "Drafts the postsecondary transition section of the IEP required by 34 C.F.R. § 300.320(b) beginning not later than the first IEP in effect when the student turns 16 (or younger if the IEP team determines), including appropriate measurable postsecondary goals based on age-appropriate transition assessments and the transition services needed to assist the student in reaching those goals. Use when the IEP team is preparing the initial or annual transition section for a student in the transition age window.",
+          "when_to_use_summary": [
+            "Student turning 16 next IEP. Draft the transition section.",
+            "Annual IEP for a 17-year-old. Update the transition plan.",
+            "Build the transition section based on the transition assessment we just finished."
+          ],
+          "slash_command": "/transition-plan-drafter",
+          "skill_md_path": "plugins/special-education/skills/transition-plan-drafter/SKILL.md",
+          "example_path": "plugins/special-education/skills/transition-plan-drafter/examples/transition-plan-pine-ridge.md"
+        }
+      ]
+    },
+    {
+      "name": "student-services",
+      "display_name": "Student Services",
+      "description": "Claude skills for student services in K-12 school districts. Built for school counselors, deans of students, assistant principals, Title IX coordinators, 504 coordinators, McKinney-Vento liaisons, and threat assessment team members. Output here is procedurally precise; due process requires it.",
+      "install_command": "/plugin install student-services@whitegloveai-k12",
+      "skill_count": 7,
+      "icon": "student-services",
+      "skills": [
+        {
+          "name": "504-plan-drafter",
+          "display_name": "504 Plan Drafter",
+          "description": "Drafts a Section 504 accommodation plan under Section 504 of the Rehabilitation Act of 1973 (29 U.S.C. § 794 and 34 C.F.R. Part 104) for a student who has been determined eligible because of a physical or mental impairment that substantially limits one or more major life activities. Captures eligibility basis, the major life activities affected, accommodations, services, the implementing personnel, and the review schedule. Use after a 504 eligibility determination meeting and before the plan goes into effect.",
+          "when_to_use_summary": [
+            "504 team met today and found the student eligible. Draft the plan.",
+            "Annual 504 review — draft the updated plan.",
+            "Newly diagnosed Type 1 diabetes. Draft the 504 with the school nurse's medical plan attached."
+          ],
+          "slash_command": "/504-plan-drafter",
+          "skill_md_path": "plugins/student-services/skills/504-plan-drafter/SKILL.md",
+          "example_path": "plugins/student-services/skills/504-plan-drafter/examples/504-plan-type1-diabetes.md"
+        },
+        {
+          "name": "attendance-intervention-letter",
+          "display_name": "Attendance Intervention Letter",
+          "description": "Drafts a tier-appropriate attendance/truancy intervention letter to the family — Tier 1 informational notice, Tier 2 intervention plan, or Tier 3 statutory referral. Capture the attendance record, the cause inquiry, the available supports, and any statutory next steps under state compulsory attendance law. Use after the campus attendance team has reviewed a student's pattern of absences and identified the appropriate intervention tier.",
+          "when_to_use_summary": [
+            "Tier 1 — first attendance letter, three unexcused absences. Draft it.",
+            "Tier 2 — student now at seven unexcused absences. Draft the intervention plan letter.",
+            "Tier 3 — exceeded the statutory threshold. Draft the truancy referral notice."
+          ],
+          "slash_command": "/attendance-intervention-letter",
+          "skill_md_path": "plugins/student-services/skills/attendance-intervention-letter/SKILL.md",
+          "example_path": "plugins/student-services/skills/attendance-intervention-letter/examples/tier-2-letter-grade-7.md"
+        },
+        {
+          "name": "discipline-due-process-checker",
+          "display_name": "Discipline Due Process Checker",
+          "description": "Audits a proposed short-term suspension, long-term suspension, or expulsion against the constitutional due process floor established in Goss v. Lopez, 419 U.S. 565 (1975) and crosswalks the proposed action against the district code of conduct. Use before a campus administrator finalizes a suspension/expulsion recommendation so that notice, evidence, and an opportunity to be heard are documented before discipline is imposed.",
+          "when_to_use_summary": [
+            "We're recommending a three-day suspension. Run the due process check.",
+            "Long-term suspension for fighting — does this hold up under Goss?",
+            "The principal wants to expel. Walk me through what we need before the hearing."
+          ],
+          "slash_command": "/discipline-due-process-checker",
+          "skill_md_path": "plugins/student-services/skills/discipline-due-process-checker/SKILL.md",
+          "example_path": "plugins/student-services/skills/discipline-due-process-checker/examples/short-term-suspension-check.md"
+        },
+        {
+          "name": "mckinney-vento-eligibility-helper",
+          "display_name": "Mckinney Vento Eligibility Helper",
+          "description": "Walks an enrollment scenario through McKinney-Vento eligibility under 42 U.S.C. § 11434a and documents the corresponding rights — immediate enrollment, school of origin, and transportation — under 42 U.S.C. § 11432(g). Use at enrollment when a family's housing circumstances suggest possible homelessness, when a transfer student arrives without records, or when an existing student's housing situation changes.",
+          "when_to_use_summary": [
+            "Family arrived for enrollment without an address. Help me work through McKinney-Vento.",
+            "Student says they're living with another family because they lost their apartment. Are they MV-eligible?",
+            "Walk me through the eligibility check for a student who is doubled-up."
+          ],
+          "slash_command": "/mckinney-vento-eligibility-helper",
+          "skill_md_path": "plugins/student-services/skills/mckinney-vento-eligibility-helper/SKILL.md",
+          "example_path": "plugins/student-services/skills/mckinney-vento-eligibility-helper/examples/doubled-up-enrollment.md"
+        },
+        {
+          "name": "student-conduct-letter-drafter",
+          "display_name": "Student Conduct Letter Drafter",
+          "description": "Drafts the parent-facing disciplinary action notice for a student suspension, placement to a disciplinary alternative setting, or expulsion recommendation. Captures the required notice elements consistent with the constitutional due process floor in Goss v. Lopez, 419 U.S. 565 (1975) — charges, evidence summary, consequence, hearing and appeal rights, and any IDEA/504 considerations. Use after the due process check is complete and before the letter is sent home.",
+          "when_to_use_summary": [
+            "Draft the suspension letter for this incident.",
+            "We have a fight, three days OSS. Draft the parent notice.",
+            "Recommendation to the DAEP — write the letter to the family."
+          ],
+          "slash_command": "/student-conduct-letter-drafter",
+          "skill_md_path": "plugins/student-services/skills/student-conduct-letter-drafter/SKILL.md",
+          "example_path": "plugins/student-services/skills/student-conduct-letter-drafter/examples/three-day-oss-letter.md"
+        },
+        {
+          "name": "threat-assessment-narrative",
+          "display_name": "Threat Assessment Narrative",
+          "description": "Drafts behavioral threat assessment team (BTAT) documentation summarizing the inquiry, the team's risk-level rationale, the intervention plan, and the re-evaluation cadence. Skill is model-agnostic and supports the structures districts adopt (Virginia model, Salem-Keizer, NTAC framework, etc.). Use after the behavioral threat assessment team has convened and the team needs a written record consistent with the district's adopted model and applicable federal civil rights and privacy law.",
+          "when_to_use_summary": [
+            "Threat assessment team met today. Draft the documentation.",
+            "Document the BTAT outcome — low risk, intervention plan in place.",
+            "Moderate-risk finding, social-emotional supports plus check-ins. Draft the narrative."
+          ],
+          "slash_command": "/threat-assessment-narrative",
+          "skill_md_path": "plugins/student-services/skills/threat-assessment-narrative/SKILL.md",
+          "example_path": "plugins/student-services/skills/threat-assessment-narrative/examples/low-risk-narrative-high-school.md"
+        },
+        {
+          "name": "title-ix-intake-summary",
+          "display_name": "Title Ix Intake Summary",
+          "description": "Drafts a structured intake summary for the Title IX coordinator under Title IX of the Education Amendments of 1972 (20 U.S.C. § 1681 et seq. and 34 C.F.R. Part 106). Captures what the campus learned, when, from whom, and the initial supportive measures offered, without making determinations of responsibility. Use after a report of sex-based harassment or discrimination has reached a campus administrator and before the Title IX coordinator opens or declines a formal process.",
+          "when_to_use_summary": [
+            "A student reported sexual harassment by another student. Draft the Title IX intake.",
+            "Parent called about a possible dating-violence incident between two students. Draft the intake.",
+            "We have an allegation involving a staff member and a student. Draft the intake summary for the coordinator."
+          ],
+          "slash_command": "/title-ix-intake-summary",
+          "skill_md_path": "plugins/student-services/skills/title-ix-intake-summary/SKILL.md",
+          "example_path": "plugins/student-services/skills/title-ix-intake-summary/examples/student-to-student-intake.md"
+        }
+      ]
+    },
+    {
+      "name": "board-ops",
+      "display_name": "Board Operations",
+      "description": "Claude skills for school board operations. Built for board secretaries, executive assistants to the superintendent, board liaisons, and policy staff. Output here is procedurally formatted and open-meetings-aware.",
+      "install_command": "/plugin install board-ops@whitegloveai-k12",
+      "skill_count": 6,
+      "icon": "board",
+      "skills": [
+        {
+          "name": "agenda-builder",
+          "display_name": "Agenda Builder",
+          "description": "Drafts a school board meeting agenda from a list of items, with the standard sections boards expect (call to order, pledges, recognitions, public comment window, consent items, action items, reports, executive session, future agenda items, adjournment). Use when the board secretary or executive assistant needs to assemble a postable agenda from raw items submitted by the superintendent and cabinet, and the agenda must be ready for posting under your state open-meetings statute.",
+          "when_to_use_summary": [
+            "Draft the agenda for the May regular board meeting.",
+            "Here are the items cabinet submitted — put them in the right sections.",
+            "Build the special-called meeting agenda for the bond canvass."
+          ],
+          "slash_command": "/agenda-builder",
+          "skill_md_path": "plugins/board-ops/skills/agenda-builder/SKILL.md",
+          "example_path": "plugins/board-ops/skills/agenda-builder/examples/regular-board-meeting-may.md"
+        },
+        {
+          "name": "board-packet-prep",
+          "display_name": "Board Packet Prep",
+          "description": "Assembles the board packet — superintendent cover memo, restated agenda, indexed attachments for each agenda item, transmittal date, and a completeness checklist. Use when the executive assistant to the superintendent or board liaison needs to compile and transmit the packet to trustees in advance of a meeting and the working materials are scattered across cabinet contributors.",
+          "when_to_use_summary": [
+            "Build the board packet for the May 18 meeting.",
+            "Cabinet has submitted backup — assemble the packet.",
+            "Draft the superintendent's cover memo and the attachment index."
+          ],
+          "slash_command": "/board-packet-prep",
+          "skill_md_path": "plugins/board-ops/skills/board-packet-prep/SKILL.md",
+          "example_path": "plugins/board-ops/skills/board-packet-prep/examples/may-board-packet-transmittal.md"
+        },
+        {
+          "name": "minutes-drafter",
+          "display_name": "Minutes Drafter",
+          "description": "Drafts school board meeting minutes from notes or a transcript. Records motions, seconds, votes by name, actions taken, and the time the meeting recessed and reconvened from executive session. Use when the board secretary needs to produce minutes for adoption at the next meeting and the working record is a set of handwritten notes, a meeting recording, or a rough transcript.",
+          "when_to_use_summary": [
+            "Draft minutes for the April 20 regular board meeting from these notes.",
+            "Turn this transcript into board minutes.",
+            "Pull the motions and roll-call votes out of this recording and write the minutes."
+          ],
+          "slash_command": "/minutes-drafter",
+          "skill_md_path": "plugins/board-ops/skills/minutes-drafter/SKILL.md",
+          "example_path": "plugins/board-ops/skills/minutes-drafter/examples/regular-board-meeting-may-minutes.md"
+        },
+        {
+          "name": "policy-update-tracker",
+          "display_name": "Policy Update Tracker",
+          "description": "Tracks a proposed update to the district policy manual — redline summary, rationale, legal basis, recommended first-reading and adoption dates, and crosswalk to affected campus and administrative regulations. Use when a policy service issues an update or the superintendent's office identifies a local policy needing revision, and the board liaison needs a tracker entry ready for the policy committee or board packet.",
+          "when_to_use_summary": [
+            "TASB issued Update 122 — build the tracker entry for board packet.",
+            "We need to revise the local AI use policy. Draft the tracker.",
+            "Track the proposed update to the bullying policy EID(LOCAL)."
+          ],
+          "slash_command": "/policy-update-tracker",
+          "skill_md_path": "plugins/board-ops/skills/policy-update-tracker/SKILL.md",
+          "example_path": "plugins/board-ops/skills/policy-update-tracker/examples/local-ai-use-policy-update.md"
+        },
+        {
+          "name": "public-comment-summarizer",
+          "display_name": "Public Comment Summarizer",
+          "description": "Summarizes public comments received during a board meeting by theme and position, preserving the public record without taking sides or characterizing speakers. Use when the board secretary or board liaison needs a neutral thematic summary of public-comment input for the superintendent's office, the board's reflection, or a follow-up communication, and the working record is a sign-in sheet, written comments, and meeting audio.",
+          "when_to_use_summary": [
+            "Summarize the public comments from the May 18 board meeting.",
+            "Thirty speakers signed up on the bond — group by theme.",
+            "Write up the public comment record for the superintendent's review."
+          ],
+          "slash_command": "/public-comment-summarizer",
+          "skill_md_path": "plugins/board-ops/skills/public-comment-summarizer/SKILL.md",
+          "example_path": "plugins/board-ops/skills/public-comment-summarizer/examples/policy-update-public-comment.md"
+        },
+        {
+          "name": "resolution-drafter",
+          "display_name": "Resolution Drafter",
+          "description": "Drafts a school board resolution with title, recital paragraphs (\"WHEREAS\"), ordering paragraphs (\"NOW THEREFORE BE IT RESOLVED\"), and a vote record block. Use when the board is being asked to take a formal position by resolution — recognition, policy statement, support or opposition, legislative position, or ceremonial action — and the board secretary or superintendent's office needs the draft for the packet.",
+          "when_to_use_summary": [
+            "Draft a resolution recognizing Teacher of the Year.",
+            "We need a resolution supporting the legislative priorities.",
+            "Draft the resolution adopting the tax rate."
+          ],
+          "slash_command": "/resolution-drafter",
+          "skill_md_path": "plugins/board-ops/skills/resolution-drafter/SKILL.md",
+          "example_path": "plugins/board-ops/skills/resolution-drafter/examples/resolution-calling-november-election.md"
+        }
+      ]
+    },
+    {
+      "name": "superintendent",
+      "display_name": "Superintendent",
+      "description": "Claude skills for the superintendent's office. Built for superintendents, deputy/assistant superintendents, chiefs of staff, and the executive office staff who turn around community communications under time pressure.",
+      "install_command": "/plugin install superintendent@whitegloveai-k12",
+      "skill_count": 5,
+      "icon": "superintendent",
+      "skills": [
+        {
+          "name": "cabinet-briefing-memo",
+          "display_name": "Cabinet Briefing Memo",
+          "description": "Drafts an internal briefing memo for the superintendent's cabinet on a contested or sensitive topic where the cabinet must understand the issue, weigh options, and make a decision. Use when the superintendent or chief of staff needs a structured memo (summary, background, options with pros and cons, recommendation, decision needed) for the next cabinet meeting on issues such as a proposed policy change, a contested campus reorganization, a vendor selection with budget impact, or a community-pressure response.",
+          "when_to_use_summary": [
+            "Draft the cabinet memo on the cell-phone-during-school-hours policy.",
+            "Cabinet needs to decide on the elementary boundary change. Draft the memo.",
+            "We need a briefing memo for cabinet on the new AI policy."
+          ],
+          "slash_command": "/cabinet-briefing-memo",
+          "skill_md_path": "plugins/superintendent/skills/cabinet-briefing-memo/SKILL.md",
+          "example_path": "plugins/superintendent/skills/cabinet-briefing-memo/examples/cell-phone-policy-cabinet-memo.md"
+        },
+        {
+          "name": "community-letter-drafter",
+          "display_name": "Community Letter Drafter",
+          "description": "Drafts a superintendent letter to families and the community on a district-wide issue — bond election information, redistricting, calendar change, security incident follow-up, policy change, or other district position requiring a clear, signed communication from the superintendent. Use when the superintendent's office needs a structured letter (salutation, issue, context, district position, what families can do, next steps, sign-off) for distribution by email, mailed letter, website, or robocall.",
+          "when_to_use_summary": [
+            "Draft my letter to families on the bond election.",
+            "We need a letter from the superintendent on the redistricting recommendation.",
+            "Calendar change next year — moving spring break. Draft the letter."
+          ],
+          "slash_command": "/community-letter-drafter",
+          "skill_md_path": "plugins/superintendent/skills/community-letter-drafter/SKILL.md",
+          "example_path": "plugins/superintendent/skills/community-letter-drafter/examples/bond-election-information-letter.md"
+        },
+        {
+          "name": "crisis-comms-script",
+          "display_name": "Crisis Comms Script",
+          "description": "Drafts an initial holding statement plus the 24-, 48-, and 72-hour follow-up sequence for an active crisis at a district campus or districtwide — lockdown, threat, serious injury, weather emergency mid-day, cybersecurity incident, or other event requiring rapid sequenced communication to families, staff, media, and the board. Use when the superintendent or communications director needs a structured, audience-segmented script set ready for review and release as facts are confirmed.",
+          "when_to_use_summary": [
+            "Active lockdown at Westbridge. Draft the initial statement.",
+            "Lockdown is over; turned out to be a non-credible threat. Draft the 24-, 48-, and 72-hour sequence.",
+            "We had a serious injury on a field trip. Draft the family and media statements."
+          ],
+          "slash_command": "/crisis-comms-script",
+          "skill_md_path": "plugins/superintendent/skills/crisis-comms-script/SKILL.md",
+          "example_path": "plugins/superintendent/skills/crisis-comms-script/examples/lockdown-non-credible-threat-sequence.md"
+        },
+        {
+          "name": "state-of-district-narrative",
+          "display_name": "State of District Narrative",
+          "description": "Drafts the narrative for a state-of-the-district report organized by the board's adopted goals or the district's strategic plan pillars, integrating academic indicators, finance summary, operational highlights, and a looking-ahead section. Use when the superintendent's office is preparing an annual state-of-the-district address, the printed state-of-the-district report, the board year-in-review packet, or a chamber-of-commerce/community presentation that requires a coherent, indicator-driven narrative.",
+          "when_to_use_summary": [
+            "Draft the state-of-the-district narrative for our March address.",
+            "I need the annual report narrative organized around our four board goals.",
+            "Draft a chamber-of-commerce version of the state-of-the-district talk — 20 minutes."
+          ],
+          "slash_command": "/state-of-district-narrative",
+          "skill_md_path": "plugins/superintendent/skills/state-of-district-narrative/SKILL.md",
+          "example_path": "plugins/superintendent/skills/state-of-district-narrative/examples/state-of-district-three-pillar-excerpt.md"
+        },
+        {
+          "name": "weather-closure-message",
+          "display_name": "Weather Closure Message",
+          "description": "Drafts an inclement-weather closure, delay, early-release, or e-learning-day message for families and staff from the superintendent's office. Use when the superintendent or chief of staff needs a clear, calm, parallel set of messages (closure with rationale, two-hour delay with bus implications, early release with childcare guidance, or a school-day modification to e-learning where district policy permits) for fast release across SMS, email, robocall, and the district website.",
+          "when_to_use_summary": [
+            "We're closing schools tomorrow for ice. Draft the message.",
+            "Two-hour delay tomorrow. Need the family message and the staff message.",
+            "Early release at 11:30 today because of incoming weather. Draft the parent text and the email."
+          ],
+          "slash_command": "/weather-closure-message",
+          "skill_md_path": "plugins/superintendent/skills/weather-closure-message/SKILL.md",
+          "example_path": "plugins/superintendent/skills/weather-closure-message/examples/ice-storm-wednesday-closure.md"
+        }
+      ]
+    },
+    {
+      "name": "federal-programs",
+      "display_name": "Federal Programs",
+      "description": "Claude skills for federal-programs staff in K-12 school districts. Built for Title I directors, federal-programs coordinators, grant accountants, Perkins coordinators, ESSER PMO leads, and consolidated-application owners. Output here is audit-grade.",
+      "install_command": "/plugin install federal-programs@whitegloveai-k12",
+      "skill_count": 6,
+      "icon": "federal-programs",
+      "skills": [
+        {
+          "name": "consolidated-application-narrative",
+          "display_name": "Consolidated Application Narrative",
+          "description": "Drafts narrative sections for the LEA's annual ESSA consolidated application to the state education agency, combining Title I Part A (20 U.S.C. § 6301 et seq.), Title II Part A (20 U.S.C. § 6601 et seq.), Title III Part A (20 U.S.C. § 6801 et seq.), and Title IV Part A (20 U.S.C. § 7111 et seq.) into a single coordinated submission. Cross-references between titles where activities overlap — Title I supplemented by Title II-A professional development, Title III English-learner services, and Title IV-A student-support programs — and documents supplement-not-supplant alignment, equitable services to non-public schools, and required private-school consultation. Use when the federal-programs director, Title I coordinator, or grant accountant is preparing the consolidated application for state submission or amending an approved application mid-year.",
+          "when_to_use_summary": [
+            "Draft the consolidated application narrative for state submission this cycle.",
+            "Write the cross-title coordination section showing how Title I, II-A, and III work together at our Title I campuses.",
+            "We're amending the consolidated app to reflect the new Title IV-A activity — draft the amendment narrative."
+          ],
+          "slash_command": "/consolidated-application-narrative",
+          "skill_md_path": "plugins/federal-programs/skills/consolidated-application-narrative/SKILL.md",
+          "example_path": "plugins/federal-programs/skills/consolidated-application-narrative/examples/title-i-title-ii-coordination-excerpt.md"
+        },
+        {
+          "name": "esser-spending-justifier",
+          "display_name": "Esser Spending Justifier",
+          "description": "Drafts the audit-grade allowability and reasonableness justification for an Elementary and Secondary School Emergency Relief (ESSER) expenditure. Applies the Uniform Guidance allowability framework at 2 C.F.R. § 200.403–.405 — necessary, reasonable, allocable — and documents the nexus to COVID-19 response and to identified student needs. Distinguishes ESSER I (CARES Act, Pub. L. 116-136), ESSER II (CRRSA, Pub. L. 116-260), and ESSER III (ARP, Pub. L. 117-2), and reflects ARP-ESSER's specific authority for academic, social, emotional, mental-health, and lost-instructional-time supports. Use when the grant accountant, federal-programs director, or ESSER PMO lead needs a written justification for an obligation, a purchase order, a payroll allocation, an existing expenditure flagged in monitoring, or a draft amendment to the LEA ESSER plan.",
+          "when_to_use_summary": [
+            "Justify the hire of three interventionists from ARP-ESSER for 2025-2026.",
+            "Draft the allowability narrative for the HVAC project we want to charge to ESSER II.",
+            "Monitor flagged our summer-learning contract — we need the supplemental justification."
+          ],
+          "slash_command": "/esser-spending-justifier",
+          "skill_md_path": "plugins/federal-programs/skills/esser-spending-justifier/SKILL.md",
+          "example_path": "plugins/federal-programs/skills/esser-spending-justifier/examples/arp-esser-intervention-teachers.md"
+        },
+        {
+          "name": "grant-monitoring-response",
+          "display_name": "Grant Monitoring Response",
+          "description": "Drafts the district's audit-grade management response to a federal-program monitoring finding from a state education agency or U.S. Department of Education monitor. For each finding, generates a structured response that cites the finding, accepts or disputes it on a stated basis, lays out a corrective action plan (CAP) under 2 C.F.R. § 200.521, identifies evidence to be submitted, names the responsible party, and commits to a timeline. Use when the federal-programs director, Title I coordinator, ESSER PMO lead, Perkins coordinator, or grant accountant has received a monitoring report and must produce the management response within the SEA's stated deadline.",
+          "when_to_use_summary": [
+            "We received a Title I monitoring finding on parent and family engagement set-aside documentation — draft the response.",
+            "Draft the management response to the ESSER monitoring report — three findings to address.",
+            "The SEA flagged our Perkins V CLNA for missing the size-scope-quality narrative — draft the CAP."
+          ],
+          "slash_command": "/grant-monitoring-response",
+          "skill_md_path": "plugins/federal-programs/skills/grant-monitoring-response/SKILL.md",
+          "example_path": "plugins/federal-programs/skills/grant-monitoring-response/examples/title-i-parent-engagement-finding-response.md"
+        },
+        {
+          "name": "perkins-application-helper",
+          "display_name": "Perkins Application Helper",
+          "description": "Drafts narrative sections for a Perkins V local application for career and technical education funding under 20 U.S.C. § 2354 (Strengthening Career and Technical Education for the 21st Century Act, Pub. L. 115-224). Covers the comprehensive local needs assessment under 20 U.S.C. § 2354(d), the plan for programs of study, services for special populations, recruitment and retention, work-based learning, and the alignment to size, scope, and quality requirements at 20 U.S.C. § 2324. Use when the Perkins coordinator, CTE director, or federal-programs director is drafting the Perkins V local application for state submission, refreshing the biennial comprehensive local needs assessment, or amending the local application for a new pathway.",
+          "when_to_use_summary": [
+            "Draft the comprehensive local needs assessment for our Perkins V application.",
+            "Write the programs-of-study section for the Culinary Arts pathway.",
+            "We're adding a Cybersecurity pathway — draft the local-application narrative."
+          ],
+          "slash_command": "/perkins-application-helper",
+          "skill_md_path": "plugins/federal-programs/skills/perkins-application-helper/SKILL.md",
+          "example_path": "plugins/federal-programs/skills/perkins-application-helper/examples/pine-ridge-isd-culinary-arts-clna.md"
+        },
+        {
+          "name": "set-aside-justification",
+          "display_name": "Set Aside Justification",
+          "description": "Documents the LEA's required and elective Title I Part A set-aside expenditures with citation-precise allowability justification. Covers the homeless children and youth set-aside under 20 U.S.C. § 6313(c)(3)(A) (cross-referenced to McKinney-Vento, 42 U.S.C. § 11431 et seq.), the parent and family engagement set-aside at 1 percent under 20 U.S.C. § 6318(a)(3)(A) when the Title I Part A allocation exceeds $500,000, the equitable services for non-public schools under 20 U.S.C. § 6320, and elective professional development and other district-discretionary set-asides. Use when the Title I coordinator, federal-programs director, or grant accountant is documenting set-aside expenditures for the LEA plan, responding to a monitoring finding on a set-aside, or preparing the annual set-aside ledger for state submission.",
+          "when_to_use_summary": [
+            "Document the 1 percent parent and family engagement set-aside for this year's Title I allocation.",
+            "Draft the homeless set-aside justification under § 1113(c)(3)(A) — we're allocating $24,000.",
+            "We need the equitable services set-aside narrative for the LEA plan."
+          ],
+          "slash_command": "/set-aside-justification",
+          "skill_md_path": "plugins/federal-programs/skills/set-aside-justification/SKILL.md",
+          "example_path": "plugins/federal-programs/skills/set-aside-justification/examples/pine-ridge-isd-parent-engagement-set-aside.md"
+        },
+        {
+          "name": "title-i-narrative",
+          "display_name": "Title I Narrative",
+          "description": "Drafts a Title I Part A program narrative for the LEA plan or the Title I section of the state consolidated application under 20 U.S.C. § 6312 (ESEA as amended by ESSA). Captures comprehensive needs assessment, alignment to challenging state academic standards, the schoolwide-program design under 20 U.S.C. § 6314 or the targeted-assistance design under 20 U.S.C. § 6315, parent and family engagement under 20 U.S.C. § 6318, and coordination across federal programs. Use when the federal-programs director, Title I coordinator, or assistant superintendent for academics is preparing the LEA plan narrative, refreshing a campus schoolwide-program plan, or assembling the Title I section of the consolidated application for state submission.",
+          "when_to_use_summary": [
+            "Draft the Title I needs-assessment section for the LEA plan.",
+            "Write the schoolwide-program narrative for [campus].",
+            "We need the parent and family engagement section under § 1116 for the LEA plan."
+          ],
+          "slash_command": "/title-i-narrative",
+          "skill_md_path": "plugins/federal-programs/skills/title-i-narrative/SKILL.md",
+          "example_path": "plugins/federal-programs/skills/title-i-narrative/examples/pine-ridge-isd-title-i-needs-assessment.md"
+        }
+      ]
+    },
+    {
+      "name": "finance-business",
+      "display_name": "Finance & Business",
+      "description": "Claude skills for the district business office. Built for chief financial officers, business managers, budget analysts, purchasing directors, and assistant superintendents for business. Output here is GASB-aware and audit-ready.",
+      "install_command": "/plugin install finance-business@whitegloveai-k12",
+      "skill_count": 6,
+      "icon": "finance",
+      "skills": [
+        {
+          "name": "audit-response-helper",
+          "display_name": "Audit Response Helper",
+          "description": "Drafts the district's management response to a finding in the external audit — acceptance or dispute with basis, corrective action plan, evidence, responsible party, and timeline — in the format expected by the auditor and required for the single-audit findings schedule under 2 C.F.R. § 200.511. Use when the business office receives a draft finding from the external auditor and must prepare the written management response for the audit report or for the federal single-audit Schedule of Findings and Questioned Costs.",
+          "when_to_use_summary": [
+            "Draft our management response to the segregation-of-duties finding.",
+            "We received a federal single-audit finding on supplement-not-supplant. Draft the response.",
+            "Write the corrective action plan for the food service finding."
+          ],
+          "slash_command": "/audit-response-helper",
+          "skill_md_path": "plugins/finance-business/skills/audit-response-helper/SKILL.md",
+          "example_path": "plugins/finance-business/skills/audit-response-helper/examples/title-i-supplant-finding-response.md"
+        },
+        {
+          "name": "bond-communication-helper",
+          "display_name": "Bond Communication Helper",
+          "description": "Drafts a community-facing information piece for a proposed school district bond proposition or bond election — facts about the proposition, tax impact, project list, and timeline — while holding the legal line between informational content (allowed) and advocacy content (prohibited in most states under campaign-finance and electioneering law). Use when the business office, communications office, or superintendent's office is preparing a bond fact sheet, FAQ, website page, or community presentation in advance of a bond election.",
+          "when_to_use_summary": [
+            "Draft the community fact sheet for the November bond election.",
+            "Write the FAQ page for the bond proposition.",
+            "We need a one-pager on the bond projects for parents."
+          ],
+          "slash_command": "/bond-communication-helper",
+          "skill_md_path": "plugins/finance-business/skills/bond-communication-helper/SKILL.md",
+          "example_path": "plugins/finance-business/skills/bond-communication-helper/examples/pine-ridge-bond-faq.md"
+        },
+        {
+          "name": "budget-narrative-writer",
+          "display_name": "Budget Narrative Writer",
+          "description": "Drafts the written narrative section accompanying a district's annual or amended budget — general fund, special revenue, debt service, food service, capital projects — that explains revenue assumptions, expenditure categories, and fund balance posture to the board and the public. Use when the business office is preparing the proposed budget book, the budget hearing packet, the Meritorious Budget Award (ASBO) submission, or the public budget summary. GASB Statement 34 and Statement 54 aware.",
+          "when_to_use_summary": [
+            "Draft the general fund narrative for next year's proposed budget.",
+            "Write the food service fund narrative for the budget book.",
+            "We need the debt service narrative for the budget hearing packet."
+          ],
+          "slash_command": "/budget-narrative-writer",
+          "skill_md_path": "plugins/finance-business/skills/budget-narrative-writer/SKILL.md",
+          "example_path": "plugins/finance-business/skills/budget-narrative-writer/examples/general-fund-narrative.md"
+        },
+        {
+          "name": "financial-transparency-report",
+          "display_name": "Financial Transparency Report",
+          "description": "Drafts the narrative for a public financial transparency report — a citizen-facing summary of district revenue, expenditures, fund-level reporting, debt, and reserve posture, with optional peer-district comparisons. Use when the business office is producing the annual financial transparency page, the popular annual financial report (PAFR), the citizen-centric financial summary, or the public dashboard companion narrative. GASB-aware; built to translate audited financials into plain language.",
+          "when_to_use_summary": [
+            "Draft the financial transparency page for the district website.",
+            "Write the Popular Annual Financial Report narrative.",
+            "We need the citizen-centric financial summary for the back of the proposed budget book."
+          ],
+          "slash_command": "/financial-transparency-report",
+          "skill_md_path": "plugins/finance-business/skills/financial-transparency-report/SKILL.md",
+          "example_path": "plugins/finance-business/skills/financial-transparency-report/examples/pine-ridge-transparency-report.md"
+        },
+        {
+          "name": "purchasing-rfp-builder",
+          "display_name": "Purchasing Rfp Builder",
+          "description": "Drafts a Request for Proposals (RFP) for district procurement — scope of work, evaluation criteria, required contract terms, and submission requirements — that meets the federal Uniform Guidance procurement standards (2 C.F.R. §§ 200.317-.327) where federal funds are involved. Use when the business office or purchasing department is procuring goods or services above the district's micro-purchase or small-purchase threshold, especially when federal funds (ESSER, Title I, IDEA Part B, child nutrition, Perkins, E-rate) participate.",
+          "when_to_use_summary": [
+            "Draft the RFP for the district's instructional technology refresh.",
+            "We need an RFP for the food service management contract.",
+            "Build the RFP for the bus replacement procurement."
+          ],
+          "slash_command": "/purchasing-rfp-builder",
+          "skill_md_path": "plugins/finance-business/skills/purchasing-rfp-builder/SKILL.md",
+          "example_path": "plugins/finance-business/skills/purchasing-rfp-builder/examples/instructional-tech-rfp.md"
+        },
+        {
+          "name": "tax-rate-notice-drafter",
+          "display_name": "Tax Rate Notice Drafter",
+          "description": "Drafts the statutory tax-rate adoption notice and supporting public-hearing materials for a school district considering its annual tax rate. Use when the business office is preparing the proposed-tax-rate notice, the notice-of-public-hearing on a tax increase, the board agenda item for tax-rate adoption, or the newspaper / website posting required by state Truth-in-Taxation law. Skill is jurisdiction-agnostic; Texas Truth-in-Taxation citations appear in examples only.",
+          "when_to_use_summary": [
+            "Draft the notice of proposed tax rate for the public hearing.",
+            "We need the newspaper notice and the website posting for the tax-rate hearing.",
+            "Write the board agenda item for tax-rate adoption."
+          ],
+          "slash_command": "/tax-rate-notice-drafter",
+          "skill_md_path": "plugins/finance-business/skills/tax-rate-notice-drafter/SKILL.md",
+          "example_path": "plugins/finance-business/skills/tax-rate-notice-drafter/examples/pine-ridge-tax-rate-notice.md"
+        }
+      ]
+    },
+    {
+      "name": "hr-personnel",
+      "display_name": "HR & Personnel",
+      "description": "Claude skills for district HR and personnel. Built for HR directors, talent acquisition staff, employee relations specialists, and benefits coordinators.",
+      "install_command": "/plugin install hr-personnel@whitegloveai-k12",
+      "skill_count": 5,
+      "icon": "hr",
+      "skills": [
+        {
+          "name": "ada-accommodation-letter",
+          "display_name": "Ada Accommodation Letter",
+          "description": "Drafts the employee ADA accommodation interactive-process letter under 42 U.S.C. § 12111 et seq. (Title I employment). Engages the interactive process, requests medical documentation supporting the functional limitation and the link to a job function, proposes accommodations or initiates undue hardship analysis, and documents the dialogue. Use when an employee has requested an accommodation or when HR or a supervisor has notice that an accommodation may be needed.",
+          "when_to_use_summary": [
+            "Maintenance employee submitted a doctor's note. Draft the interactive-process letter.",
+            "Teacher requested a permanent classroom on the first floor. Start the ADA dialogue.",
+            "Bus driver shared a medical diagnosis with supervisor. Draft the next-step letter."
+          ],
+          "slash_command": "/ada-accommodation-letter",
+          "skill_md_path": "plugins/hr-personnel/skills/ada-accommodation-letter/SKILL.md",
+          "example_path": "plugins/hr-personnel/skills/ada-accommodation-letter/examples/maintenance-employee-chronic-condition.md"
+        },
+        {
+          "name": "employee-handbook-updater",
+          "display_name": "Employee Handbook Updater",
+          "description": "Drafts a proposed handbook edit with rationale, legal basis, redline against current language, and recommended adoption date. Use when HR or the superintendent's office needs to revise an employee handbook section in response to a new law, a board policy change, an incident, or a practice gap, and wants a board-ready edit package rather than free-form notes.",
+          "when_to_use_summary": [
+            "FLSA salary threshold changed. Draft the handbook update for non-exempt classifications.",
+            "Board adopted a new remote-work policy. Update the handbook accordingly.",
+            "We had an incident around social media use. Tighten the handbook section."
+          ],
+          "slash_command": "/employee-handbook-updater",
+          "skill_md_path": "plugins/hr-personnel/skills/employee-handbook-updater/SKILL.md",
+          "example_path": "plugins/hr-personnel/skills/employee-handbook-updater/examples/hybrid-work-policy-update.md"
+        },
+        {
+          "name": "evaluation-narrative-helper",
+          "display_name": "Evaluation Narrative Helper",
+          "description": "Drafts evaluator narrative for a staff evaluation, organized by the domains of the district's adopted instructional framework (T-TESS, Marzano, Danielson, or local). Anchors every evaluative statement to observable evidence from the lesson, walkthrough, or appraisal cycle. Use when an appraiser has observation notes and needs to convert them into a defensible, evidence-anchored narrative for the formal evaluation record.",
+          "when_to_use_summary": [
+            "I have my T-TESS Domain 2 observation notes from yesterday. Draft the Instruction narrative.",
+            "Year-end summative narrative for Ms. Chen. Pull together the four-domain write-up from my observations and her self-assessment.",
+            "Draft the formative observation narrative from these walkthrough notes."
+          ],
+          "slash_command": "/evaluation-narrative-helper",
+          "skill_md_path": "plugins/hr-personnel/skills/evaluation-narrative-helper/SKILL.md",
+          "example_path": "plugins/hr-personnel/skills/evaluation-narrative-helper/examples/t-tess-domain-2-instruction.md"
+        },
+        {
+          "name": "grievance-response-drafter",
+          "display_name": "Grievance Response Drafter",
+          "description": "Drafts a response to an employee grievance at the appropriate level (Level I supervisor, Level II superintendent, Level III board), tracking the contractual or policy grievance timeline. Use when a supervisor, superintendent, or board liaison has received a written grievance and needs a response that addresses the facts, the requested remedy, and the next-level procedural rights within the timeline.",
+          "when_to_use_summary": [
+            "Teacher filed a Level I grievance over class size. Draft my response.",
+            "Level II grievance on the superintendent's desk — denied transfer request. Draft the response.",
+            "Board grievance hearing next week. Draft the written decision letter."
+          ],
+          "slash_command": "/grievance-response-drafter",
+          "skill_md_path": "plugins/hr-personnel/skills/grievance-response-drafter/SKILL.md",
+          "example_path": "plugins/hr-personnel/skills/grievance-response-drafter/examples/level-1-class-size-grievance.md"
+        },
+        {
+          "name": "teacher-job-description",
+          "display_name": "Teacher Job Description",
+          "description": "Drafts a teaching position job description aligned to the district's instructional evaluation framework (T-TESS, Marzano, Danielson, or local) with all elements required for posting — title, reports-to, position summary, essential functions, qualifications, physical requirements, evaluation framework reference, and EEO statement. Use when HR or a campus principal needs a posting-ready job description for a new or refilled teaching position.",
+          "when_to_use_summary": [
+            "Draft a job description for a 4th grade ELA teacher at Aurora Heights.",
+            "We need to repost the 9th grade Algebra I position. Pull together the JD.",
+            "Campus has an opening for a special education co-teacher. Draft the JD."
+          ],
+          "slash_command": "/teacher-job-description",
+          "skill_md_path": "plugins/hr-personnel/skills/teacher-job-description/SKILL.md",
+          "example_path": "plugins/hr-personnel/skills/teacher-job-description/examples/4th-grade-ela-teacher.md"
+        }
+      ]
+    },
+    {
+      "name": "communications",
+      "display_name": "Communications",
+      "description": "Claude skills for the district communications office. Built for communications directors, public information officers, and central-office staff who draft on the district's behalf.",
+      "install_command": "/plugin install communications@whitegloveai-k12",
+      "skill_count": 5,
+      "icon": "communications",
+      "skills": [
+        {
+          "name": "crisis-comms-template",
+          "display_name": "Crisis Comms Template",
+          "description": "Drafts a complete crisis communications template package — initial holding statement (within 30-60 minutes), FAQ for staff and families, parent letter, social media sequence, and a follow-up cadence. K-12 specific scenarios include active threat, weather emergency, staff misconduct allegation, facility issue, and cyber incident. Use when the communications office needs a coordinated package fast, not five separate drafts.",
+          "when_to_use_summary": [
+            "Active threat at the middle school turned out to be non-credible. Draft the comms package.",
+            "Boil water notice from the city affects all campuses tomorrow. Draft the package.",
+            "We have an allegation against a teacher under investigation. Draft the holding statement and family letter."
+          ],
+          "slash_command": "/crisis-comms-template",
+          "skill_md_path": "plugins/communications/skills/crisis-comms-template/SKILL.md",
+          "example_path": "plugins/communications/skills/crisis-comms-template/examples/shelter-in-place-non-credible-threat.md"
+        },
+        {
+          "name": "parent-newsletter-builder",
+          "display_name": "Parent Newsletter Builder",
+          "description": "Drafts a campus or district parent newsletter in standard sections — principal or superintendent letter, upcoming events, academic highlights, family engagement opportunities, key dates, and reminders. Use when a principal, communications director, or campus secretary needs a monthly or weekly newsletter sent to families and wants a finished draft to edit rather than a blank page.",
+          "when_to_use_summary": [
+            "Draft the October parent newsletter for Aurora Heights Elementary.",
+            "Build the back-to-school newsletter for the high school.",
+            "Superintendent's monthly district newsletter — draft it."
+          ],
+          "slash_command": "/parent-newsletter-builder",
+          "skill_md_path": "plugins/communications/skills/parent-newsletter-builder/SKILL.md",
+          "example_path": "plugins/communications/skills/parent-newsletter-builder/examples/october-newsletter-aurora-heights.md"
+        },
+        {
+          "name": "press-release-drafter",
+          "display_name": "Press Release Drafter",
+          "description": "Drafts a district press release in standard newsroom structure — head, dateline, lead, key facts, two-source quotes, boilerplate / about-the-district, and media contact. Use when the communications office needs to announce a district event, recognition, program launch, board action, or routine good-news story to local media and the public, and the artifact should be ready for newsroom intake.",
+          "when_to_use_summary": [
+            "Draft a press release for the National Merit Scholars announcement.",
+            "We need a press release for the new dual-language program at the elementary.",
+            "Bond passage — draft a press release for tomorrow morning."
+          ],
+          "slash_command": "/press-release-drafter",
+          "skill_md_path": "plugins/communications/skills/press-release-drafter/SKILL.md",
+          "example_path": "plugins/communications/skills/press-release-drafter/examples/national-merit-scholars.md"
+        },
+        {
+          "name": "social-media-district-style",
+          "display_name": "Social Media District Style",
+          "description": "Drafts a district-voice social media post for Facebook, Twitter/X, Instagram, or LinkedIn — warm, official, FERPA-conservative — tuned to each platform's caps and conventions. Use when the communications office needs a post or a short series of platform-tuned posts about a district event, recognition, program, or community moment, and wants the language to match the district's standard voice.",
+          "when_to_use_summary": [
+            "Draft a Facebook post for tonight's community read kickoff.",
+            "We need an X post about the bond election results.",
+            "Instagram caption for first day of school photos."
+          ],
+          "slash_command": "/social-media-district-style",
+          "skill_md_path": "plugins/communications/skills/social-media-district-style/SKILL.md",
+          "example_path": "plugins/communications/skills/social-media-district-style/examples/community-read-event-series.md"
+        },
+        {
+          "name": "talking-points-writer",
+          "display_name": "Talking Points Writer",
+          "description": "Drafts talking points for a superintendent, board member, or campus principal on a contested topic — primary message, two to three supporting points, anticipated questions with proposed responses, and an explicit \"what not to say\" list. Use when the speaker has a press interview, board meeting, town hall, parent group, or community appearance on a topic that is sensitive or politically active, and needs a tight set of points they can speak from.",
+          "when_to_use_summary": [
+            "Draft talking points for the superintendent on the proposed start-time change.",
+            "Board meeting tonight on the book reconsideration request. Draft talking points.",
+            "Parent group at the high school about the new cell phone policy. Talking points."
+          ],
+          "slash_command": "/talking-points-writer",
+          "skill_md_path": "plugins/communications/skills/talking-points-writer/SKILL.md",
+          "example_path": "plugins/communications/skills/talking-points-writer/examples/start-time-change-talking-points.md"
+        }
+      ]
+    },
+    {
+      "name": "academics-instruction",
+      "display_name": "Academics & Instruction",
+      "description": "Claude skills for academics and instruction. Built for chief academic officers, curriculum directors, instructional coaches, MTSS/RTI coordinators, and assessment coordinators.",
+      "install_command": "/plugin install academics-instruction@whitegloveai-k12",
+      "skill_count": 5,
+      "icon": "academics",
+      "skills": [
+        {
+          "name": "assessment-results-explainer",
+          "display_name": "Assessment Results Explainer",
+          "description": "Drafts a parent-facing explainer for state assessment results in plain language. Explains what the score means, common misconceptions, what families can do at home, and that the result is one measure among many. Use when assessment coordinators, campus principals, or communications staff are preparing the cover letter or web explainer that goes home with state assessment score reports.",
+          "when_to_use_summary": [
+            "Draft the parent letter that goes home with our 3rd-grade reading score reports.",
+            "We need the family explainer for state math results — keep it plain language.",
+            "Write the cover letter for this year's English language proficiency results."
+          ],
+          "slash_command": "/assessment-results-explainer",
+          "skill_md_path": "plugins/academics-instruction/skills/assessment-results-explainer/SKILL.md",
+          "example_path": "plugins/academics-instruction/skills/assessment-results-explainer/examples/staar-reading-3rd-grade-letter.md"
+        },
+        {
+          "name": "curriculum-adoption-narrative",
+          "display_name": "Curriculum Adoption Narrative",
+          "description": "Drafts a board memo recommending adoption of a curriculum resource after a formal review process. Documents the process used, finalists evaluated, alignment to state standards, equity review, total cost of ownership, implementation plan, and the staff recommendation to the board. Use when the curriculum director or chief academic officer is preparing the recommendation memo for a board work session or action item, especially for adoptions partially funded by federal sources under ESSA (20 U.S.C. § 6301 et seq.).",
+          "when_to_use_summary": [
+            "Draft the board memo for our K-5 ELA adoption recommendation.",
+            "We just finished the 6-8 math review. Write the recommendation.",
+            "Board wants the curriculum adoption narrative for next month's work session."
+          ],
+          "slash_command": "/curriculum-adoption-narrative",
+          "skill_md_path": "plugins/academics-instruction/skills/curriculum-adoption-narrative/SKILL.md",
+          "example_path": "plugins/academics-instruction/skills/curriculum-adoption-narrative/examples/ela-k5-adoption-memo.md"
+        },
+        {
+          "name": "instructional-coaching-feedback",
+          "display_name": "Instructional Coaching Feedback",
+          "description": "Drafts a coaching feedback memo from classroom observation notes. Uses strengths-first framing, names one focused growth area, sets agreed next steps, and specifies what data the coach will collect on the next visit. Use when an instructional coach is converting raw observation notes into a written feedback artifact shared with a teacher after a coaching cycle visit. Coaching feedback is non-evaluative and is kept separate from formal teacher appraisal.",
+          "when_to_use_summary": [
+            "Draft the coaching memo for my observation of Ms. Patel's 2nd-grade math lesson.",
+            "I have raw notes from a coaching visit — turn them into a memo for the teacher.",
+            "Write the post-observation feedback for the coaching cycle I just wrapped."
+          ],
+          "slash_command": "/instructional-coaching-feedback",
+          "skill_md_path": "plugins/academics-instruction/skills/instructional-coaching-feedback/SKILL.md",
+          "example_path": "plugins/academics-instruction/skills/instructional-coaching-feedback/examples/coaching-feedback-2nd-year-math.md"
+        },
+        {
+          "name": "mtss-rti-narrative",
+          "display_name": "Mtss Rti Narrative",
+          "description": "Drafts the MTSS/RTI tier-movement justification narrative for an individual student. Documents the data driving the decision (universal screening, progress monitoring, diagnostic), tier history and interventions tried with outcomes, and the recommended next-tier intervention with a progress monitoring plan. Use when an MTSS team or RTI committee has reached a tier-movement decision and the team needs the documented justification. This is a general-education process narrative, NOT a special education evaluation referral, though it may inform a later referral under IDEA Part B (20 U.S.C. § 1411 et seq. and 34 C.F.R. § 300.309).",
+          "when_to_use_summary": [
+            "Document the tier 2 to tier 3 move for the student we discussed in MTSS today.",
+            "Draft the RTI justification narrative for J.M.'s tier change.",
+            "Write up the MTSS team's decision to move the student to intensive intervention."
+          ],
+          "slash_command": "/mtss-rti-narrative",
+          "skill_md_path": "plugins/academics-instruction/skills/mtss-rti-narrative/SKILL.md",
+          "example_path": "plugins/academics-instruction/skills/mtss-rti-narrative/examples/tier2-to-tier3-reading.md"
+        },
+        {
+          "name": "professional-development-plan",
+          "display_name": "Professional Development Plan",
+          "description": "Drafts a campus or district professional development plan narrative. Aligns to district instructional priorities, specifies measurable outcomes, lays out PD modalities (summer institute, job-embedded coaching, micro-credentials, PLCs), and defines follow-up. Use when the chief academic officer, professional learning director, or campus principal needs to produce the PD plan narrative for board approval, federal-funds documentation under ESSA (20 U.S.C. § 6301 et seq.), or campus improvement plan submission.",
+          "when_to_use_summary": [
+            "Draft the district PD plan narrative for the upcoming year.",
+            "We need the PD section of our Title II application — write it.",
+            "Campus improvement plan needs a PD plan aligned to our literacy priority."
+          ],
+          "slash_command": "/professional-development-plan",
+          "skill_md_path": "plugins/academics-instruction/skills/professional-development-plan/SKILL.md",
+          "example_path": "plugins/academics-instruction/skills/professional-development-plan/examples/district-literacy-pd-plan.md"
+        }
+      ]
+    },
+    {
+      "name": "technology",
+      "display_name": "Technology",
+      "description": "Claude skills for district technology and data privacy. Built for chief technology officers, chief information officers, data privacy officers, ed-tech coordinators, and cybersecurity leads. Sets the AI-governance posture for the rest of the library.",
+      "install_command": "/plugin install technology@whitegloveai-k12",
+      "skill_count": 6,
+      "icon": "technology",
+      "skills": [
+        {
+          "name": "ai-acceptable-use-policy",
+          "display_name": "Ai Acceptable Use Policy",
+          "description": "Drafts a district AI Acceptable Use Policy (AUP) covering staff, students, and vendors. Structured against the NIST AI Risk Management Framework (NIST AI 100-1) functions of Govern, Map, Measure, and Manage. Addresses FERPA-protected student data input restrictions (20 U.S.C. § 1232g and 34 C.F.R. Part 99), classroom guidance, academic integrity, vendor procurement gating, and family transparency. Use when the district is adopting its first AI policy, refreshing an existing AUP, or aligning policy with state AI laws (Texas TRAIGA, NY SHIELD-AI, California AB 1584/SOPIPA, Colorado, Illinois).",
+          "when_to_use_summary": [
+            "Draft our district AI acceptable use policy.",
+            "We need an AI AUP for staff and students before fall.",
+            "Our AUP doesn't cover AI. Add an AI addendum."
+          ],
+          "slash_command": "/ai-acceptable-use-policy",
+          "skill_md_path": "plugins/technology/skills/ai-acceptable-use-policy/SKILL.md",
+          "example_path": "plugins/technology/skills/ai-acceptable-use-policy/examples/pine-ridge-isd-ai-aup.md"
+        },
+        {
+          "name": "coppa-ferpa-vendor-review",
+          "display_name": "Coppa Ferpa Vendor Review",
+          "description": "Reviews an ed-tech vendor (including AI tools) against COPPA (15 U.S.C. § 6501 et seq. and 16 C.F.R. Part 312) and FERPA (20 U.S.C. § 1232g and 34 C.F.R. Part 99), including the school official exception at 34 C.F.R. § 99.31(a)(1) and the COPPA school authorization mechanism. Produces a decision memo with pass / conditional / fail recommendation and the contractual carve-outs needed. Use when the district is evaluating a new ed-tech or AI vendor, renewing a Data Processing Agreement, responding to a teacher tool request, or remediating an audit finding.",
+          "when_to_use_summary": [
+            "A teacher requested we approve [vendor]. Run the COPPA/FERPA review.",
+            "Renewal review for [vendor] — does the DPA still hold?",
+            "Audit finding said our DPA with [vendor] is non-compliant. Review and remediate."
+          ],
+          "slash_command": "/coppa-ferpa-vendor-review",
+          "skill_md_path": "plugins/technology/skills/coppa-ferpa-vendor-review/SKILL.md",
+          "example_path": "plugins/technology/skills/coppa-ferpa-vendor-review/examples/review-readwell-vendor.md"
+        },
+        {
+          "name": "cybersecurity-incident-classifier",
+          "display_name": "Cybersecurity Incident Classifier",
+          "description": "Classifies a K-12 cybersecurity incident by severity (informational / low / moderate / high / critical) and lists the notification triggers — FERPA (20 U.S.C. § 1232g and 34 C.F.R. Part 99), state breach notification laws, cyber insurance carrier, FBI / CISA / MS-ISAC, and the federal program officer if grant-funded systems are affected. Produces a structured classification memo. Use when an incident is detected (phishing compromise, ransomware, data exposure, lost device, vendor breach, account takeover) and the district needs to triage notification obligations.",
+          "when_to_use_summary": [
+            "A teacher's email account was compromised. Classify the incident.",
+            "Ransomware note on a campus file server. Classify and list notifications.",
+            "Vendor reported a breach affecting our data. Classify."
+          ],
+          "slash_command": "/cybersecurity-incident-classifier",
+          "skill_md_path": "plugins/technology/skills/cybersecurity-incident-classifier/SKILL.md",
+          "example_path": "plugins/technology/skills/cybersecurity-incident-classifier/examples/teacher-email-compromise.md"
+        },
+        {
+          "name": "e-rate-application-helper",
+          "display_name": "E Rate Application Helper",
+          "description": "Drafts narrative sections of an E-Rate Form 470 (competitive bid) or Form 471 (funding request) application under the FCC's Schools and Libraries Universal Service Support Mechanism, 47 C.F.R. Part 54 Subpart F. Covers eligible services (Category 1 broadband and Category 2 internal connections), competitive bidding requirements, and the CIPA certification under 47 U.S.C. § 254(h)(5). Use when the district is preparing to file Form 470 to open a competitive bid, preparing Form 471 to request funding for the year's services, responding to a USAC review inquiry, or recertifying CIPA.",
+          "when_to_use_summary": [
+            "Draft the Form 470 narrative for our broadband refresh.",
+            "Build the Form 471 service description for Category 1 fiber.",
+            "Draft the Category 2 funding request for switch and Wi-Fi refresh."
+          ],
+          "slash_command": "/e-rate-application-helper",
+          "skill_md_path": "plugins/technology/skills/e-rate-application-helper/SKILL.md",
+          "example_path": "plugins/technology/skills/e-rate-application-helper/examples/form-471-category-1-broadband.md"
+        },
+        {
+          "name": "ed-tech-vendor-questionnaire",
+          "display_name": "Ed Tech Vendor Questionnaire",
+          "description": "Drafts the security and data-privacy questionnaire sent to an ed-tech vendor before contract execution or renewal. Covers data inventory, security controls (SOC 2, ISO 27001), incident response, data return and destruction, subprocessors, retention, breach notification, certifications, SBOM where applicable, and AI-specific data uses. Aligned with FERPA (20 U.S.C. § 1232g and 34 C.F.R. Part 99) and COPPA (15 U.S.C. § 6501 et seq. and 16 C.F.R. Part 312). Use when initiating a new vendor procurement, renewing an existing vendor, responding to a teacher tool request, or remediating an audit finding.",
+          "when_to_use_summary": [
+            "Send the security and privacy questionnaire to [vendor].",
+            "Renewal questionnaire for [vendor].",
+            "Build a vendor questionnaire for an AI-specific tool."
+          ],
+          "slash_command": "/ed-tech-vendor-questionnaire",
+          "skill_md_path": "plugins/technology/skills/ed-tech-vendor-questionnaire/SKILL.md",
+          "example_path": "plugins/technology/skills/ed-tech-vendor-questionnaire/examples/questionnaire-mathpath.md"
+        },
+        {
+          "name": "one-to-one-device-policy",
+          "display_name": "One to One Device Policy",
+          "description": "Drafts a district 1:1 device acceptable use, damage, return, and digital-citizenship policy for student-assigned Chromebooks, iPads, or laptops. Covers issuance, monitoring (CIPA, 47 U.S.C. § 254(h)(5)), damage fee structure, return procedures, off-campus use, parent acknowledgment, FERPA-aware troubleshooting, and student conduct integration. Use when the district is launching, expanding, or refreshing a 1:1 device program for a grade band or districtwide.",
+          "when_to_use_summary": [
+            "Draft our 1:1 Chromebook policy for grades 6-12.",
+            "Launching iPads in K-2. Build the policy.",
+            "Refresh the device damage fee schedule and the return process."
+          ],
+          "slash_command": "/one-to-one-device-policy",
+          "skill_md_path": "plugins/technology/skills/one-to-one-device-policy/SKILL.md",
+          "example_path": "plugins/technology/skills/one-to-one-device-policy/examples/pine-ridge-isd-chromebook-policy.md"
+        }
+      ]
+    },
+    {
+      "name": "family-engagement",
+      "display_name": "Family Engagement",
+      "description": "Claude skills for family engagement. Built for family engagement coordinators, parent liaisons, multilingual learner staff, and campus engagement leads.",
+      "install_command": "/plugin install family-engagement@whitegloveai-k12",
+      "skill_count": 4,
+      "icon": "family",
+      "skills": [
+        {
+          "name": "family-survey-analyzer",
+          "display_name": "Family Survey Analyzer",
+          "description": "Summarizes findings from a family engagement survey by theme, with demographic dimensions where the data supports it, while protecting individual respondent identity. Use when a district or campus family engagement team has run a family survey — communications preferences, climate, Title I parent and family engagement input, ESSER family input, or other — and needs a written summary for leadership, the school board, or a Title I family meeting.",
+          "when_to_use_summary": [
+            "Summarize the spring family survey on communications preferences.",
+            "Pull together the themes from our Title I family engagement input survey.",
+            "We ran a quick ESSER family input survey. Draft the summary for the board."
+          ],
+          "slash_command": "/family-survey-analyzer",
+          "skill_md_path": "plugins/family-engagement/skills/family-survey-analyzer/SKILL.md",
+          "example_path": "plugins/family-engagement/skills/family-survey-analyzer/examples/communications-preferences-summary.md"
+        },
+        {
+          "name": "parent-meeting-summary",
+          "display_name": "Parent Meeting Summary",
+          "description": "Drafts a summary of a campus parent meeting capturing participants, key discussion, decisions, action items with owners and due dates, and follow-up. Use when a family engagement coordinator, principal, or parent liaison needs a clean record of a parent meeting — PTO/PTA, Title I parent night, campus advisory, principal coffee, or a single-family conference — that staff can share back with families and file as a campus record.",
+          "when_to_use_summary": [
+            "Summarize last night's Title I parent night at the campus.",
+            "Draft the recap from this morning's principal coffee.",
+            "Pull together the notes from the campus advisory meeting."
+          ],
+          "slash_command": "/parent-meeting-summary",
+          "skill_md_path": "plugins/family-engagement/skills/parent-meeting-summary/SKILL.md",
+          "example_path": "plugins/family-engagement/skills/parent-meeting-summary/examples/aurora-heights-title-i-night.md"
+        },
+        {
+          "name": "parent-volunteer-recognition",
+          "display_name": "Parent Volunteer Recognition",
+          "description": "Drafts a parent or volunteer recognition piece — newsletter feature, social media post, certificate text, year-end recognition narrative, or remarks for a recognition event — that thanks volunteers concretely, names contributions appropriately, and stays public-records-safe. Use when a campus or district wants to recognize an individual parent volunteer, a PTO/PTA group, a watch-dog or mentor program, a graduating senior class of volunteers, or a year-end recognition cohort.",
+          "when_to_use_summary": [
+            "Write a paragraph thanking the Westbridge PTO board for the auction fundraiser.",
+            "Draft an end-of-year recognition piece for our volunteer reading program.",
+            "We need certificate text for the volunteer appreciation lunch."
+          ],
+          "slash_command": "/parent-volunteer-recognition",
+          "skill_md_path": "plugins/family-engagement/skills/parent-volunteer-recognition/SKILL.md",
+          "example_path": "plugins/family-engagement/skills/parent-volunteer-recognition/examples/year-end-volunteer-cohort.md"
+        },
+        {
+          "name": "translation-request-handler",
+          "display_name": "Translation Request Handler",
+          "description": "Drafts a Title VI-aware response to a translation or interpretation request from a family with limited English proficiency, grounded in the district's language access plan, Title VI of the Civil Rights Act of 1964 (42 U.S.C. § 2000d et seq.), and the meaningful-communication standard articulated in Lau v. Nichols and the joint U.S. Department of Education / Department of Justice \"Dear Colleague\" guidance. Use when a campus or central-office staff member receives a request for translated documents, qualified interpreter services for a meeting, or sustained language access support, and needs to respond appropriately.",
+          "when_to_use_summary": [
+            "A parent asked for a Vietnamese interpreter for the IEP meeting next week. Draft the response.",
+            "Family wants all campus communications translated into Arabic. How do we respond?",
+            "We got a written translation request for a 504 meeting. Draft what to send back."
+          ],
+          "slash_command": "/translation-request-handler",
+          "skill_md_path": "plugins/family-engagement/skills/translation-request-handler/SKILL.md",
+          "example_path": "plugins/family-engagement/skills/translation-request-handler/examples/vietnamese-iep-and-ongoing-communications.md"
+        }
+      ]
+    },
+    {
+      "name": "operations",
+      "display_name": "Operations",
+      "description": "Claude skills for district operations. Built for transportation directors, child nutrition directors, facilities directors, operations chiefs, and emergency operations coordinators.",
+      "install_command": "/plugin install operations@whitegloveai-k12",
+      "skill_count": 5,
+      "icon": "operations",
+      "skills": [
+        {
+          "name": "emergency-operations-message",
+          "display_name": "Emergency Operations Message",
+          "description": "Drafts an EOC-style operational message during an active incident — for use inside the Emergency Operations Center, between the EOC and incident command, and between the district and first responders. Distinct from external-facing communications. Aligned with the National Incident Management System (NIMS) and Incident Command System (ICS) framework. Use when an incident commander, EOC chief, or operations chief needs to issue an internal situation update, resource request, or operational decision in NIMS/ICS-aligned format during an active incident.",
+          "when_to_use_summary": [
+            "Hail event hit two campuses. Draft the EOC operational message for the 1800 briefing.",
+            "Bus breakdown at the activity-route — draft the resource request to fleet and the operational message to dispatch.",
+            "Active boil-water notice from the city — draft the EOC operational message for campus principals."
+          ],
+          "slash_command": "/emergency-operations-message",
+          "skill_md_path": "plugins/operations/skills/emergency-operations-message/SKILL.md",
+          "example_path": "plugins/operations/skills/emergency-operations-message/examples/eoc-message-pine-ridge-hail-event.md"
+        },
+        {
+          "name": "facilities-condition-report",
+          "display_name": "Facilities Condition Report",
+          "description": "Drafts a facilities condition assessment (FCA) summary covering each major building component — site, envelope, roofing, structural, mechanical, electrical, plumbing, life safety, interior finishes, technology infrastructure, and ADA accessibility — with a priority level and projected cost per component. Use when the facilities director needs the campus or districtwide FCA written up for the board, the bond planning committee, or the long-range capital improvement plan. Surfaces ADA Title II (42 U.S.C. § 12131 et seq. and 28 C.F.R. Part 35) accessibility implications and environmental health and safety considerations.",
+          "when_to_use_summary": [
+            "Annual facilities condition assessment for the elementary campus — draft the summary.",
+            "Bond planning committee needs a districtwide FCA summary by component priority.",
+            "Roof replacement justification for the board — draft the condition report."
+          ],
+          "slash_command": "/facilities-condition-report",
+          "skill_md_path": "plugins/operations/skills/facilities-condition-report/SKILL.md",
+          "example_path": "plugins/operations/skills/facilities-condition-report/examples/aurora-heights-annual-fca.md"
+        },
+        {
+          "name": "nutrition-services-narrative",
+          "display_name": "Nutrition Services Narrative",
+          "description": "Drafts the narrative section for federal child nutrition program reporting and recordkeeping under the National School Lunch Program (7 C.F.R. Part 210), the School Breakfast Program (7 C.F.R. Part 220), the Child and Adult Care Food Program (7 C.F.R. Part 226), the Summer Food Service Program (7 C.F.R. Part 225), and the Fresh Fruit and Vegetable Program (7 C.F.R. § 210.13–14 and state administering agency guidance). Captures meal counts, participation rates, eligibility category breakdowns, accommodation of disabilities under 7 C.F.R. § 210.10(m), and the operational story behind the numbers. Use when the child nutrition director needs to write the end-of-year, monthly, or audit-response narrative that accompanies meal-count and claim data submitted to the state administering agency or to the district board.",
+          "when_to_use_summary": [
+            "Write the end-of-year NSLP narrative for the elementary campus.",
+            "We need the SBP participation summary for the board packet.",
+            "Draft the CACFP at-risk afterschool meals narrative for our middle school site."
+          ],
+          "slash_command": "/nutrition-services-narrative",
+          "skill_md_path": "plugins/operations/skills/nutrition-services-narrative/SKILL.md",
+          "example_path": "plugins/operations/skills/nutrition-services-narrative/examples/nslp-aurora-heights-end-of-year.md"
+        },
+        {
+          "name": "transportation-route-justifier",
+          "display_name": "Transportation Route Justifier",
+          "description": "Drafts an operational narrative justifying a transportation route change, new route, or route consolidation. Surfaces IDEA Part B related-services implications (when a student's IEP includes transportation under 20 U.S.C. § 1411 et seq. and 34 C.F.R. Part 300), McKinney-Vento school-of-origin transportation obligations under 42 U.S.C. § 11432(g)(1)(J), and Title VI national-origin/language-access considerations under 42 U.S.C. § 2000d et seq. Use when the transportation director is proposing a route change to the operations chief, the superintendent, or the board, and needs the operational and federal-compliance rationale captured in one document.",
+          "when_to_use_summary": [
+            "We need to redraw the morning route serving the new subdivision. Draft the justification.",
+            "Consolidating two afternoon routes after the enrollment shift. Draft the narrative for the operations chief.",
+            "Adding a stop to bring a McKinney-Vento student to their school of origin. Draft the route justification."
+          ],
+          "slash_command": "/transportation-route-justifier",
+          "skill_md_path": "plugins/operations/skills/transportation-route-justifier/SKILL.md",
+          "example_path": "plugins/operations/skills/transportation-route-justifier/examples/route-change-north-park-subdivision.md"
+        },
+        {
+          "name": "work-order-summarizer",
+          "display_name": "Work Order Summarizer",
+          "description": "Drafts a closeout summary for a maintenance work order, covering status, what was done, root cause analysis, parts and labor, and follow-up actions. Use when a facilities or maintenance supervisor needs to write up a completed work order for the campus principal, the operations chief, the insurance carrier, or the maintenance management system record. Captures the operational story behind the ticket and identifies preventive-maintenance follow-up.",
+          "when_to_use_summary": [
+            "Middle school HVAC failure — write the work order closeout.",
+            "Roof leak repair at the elementary campus — summarize the work order.",
+            "Boiler reset at the high school — draft the closeout summary."
+          ],
+          "slash_command": "/work-order-summarizer",
+          "skill_md_path": "plugins/operations/skills/work-order-summarizer/SKILL.md",
+          "example_path": "plugins/operations/skills/work-order-summarizer/examples/wo-hvac-failure-westbridge.md"
+        }
+      ]
+    },
+    {
+      "name": "athletics-extracurricular",
+      "display_name": "Athletics & Extracurricular",
+      "description": "Claude skills for athletics and extracurricular activities. Built for athletic directors, head coaches, fine-arts directors, UIL/state-association coordinators, and activity sponsors.",
+      "install_command": "/plugin install athletics-extracurricular@whitegloveai-k12",
+      "skill_count": 3,
+      "icon": "athletics",
+      "skills": [
+        {
+          "name": "activity-fund-justifier",
+          "display_name": "Activity Fund Justifier",
+          "description": "Drafts an activity-fund expenditure justification documenting that funds were raised for the stated purpose, the expenditure aligns with that purpose, the request complies with board policy and state activity-fund rules, and (where applicable) that booster club or parent organization funds are properly separated from district funds. Use when a campus principal, athletic director, or activity sponsor needs a defensible written justification for an activity-fund disbursement.",
+          "when_to_use_summary": [
+            "Draft the activity-fund justification for the robotics team's regional competition travel.",
+            "We need a write-up for the $3,200 band uniform purchase from the band activity fund.",
+            "Justify the cheer team's summer camp registration from the cheer activity account."
+          ],
+          "slash_command": "/activity-fund-justifier",
+          "skill_md_path": "plugins/athletics-extracurricular/skills/activity-fund-justifier/SKILL.md",
+          "example_path": "plugins/athletics-extracurricular/skills/activity-fund-justifier/examples/robotics-regional-travel.md"
+        },
+        {
+          "name": "coach-recognition-writer",
+          "display_name": "Coach Recognition Writer",
+          "description": "Drafts a coach or activity sponsor recognition piece for end-of-season banquets, retirement events, milestone awards, or school board acknowledgments. Use when the athletic director, principal, or activities coordinator needs a written tribute that captures tenure, accomplishments, specific stories of impact, and closing thanks — public-records-safe and FERPA-respectful.",
+          "when_to_use_summary": [
+            "Draft the end-of-season banquet remarks for our cross country coach.",
+            "Write a board acknowledgment for Coach Ramirez — 20 years and retiring.",
+            "We need a recognition piece for the speech and debate sponsor at the awards banquet."
+          ],
+          "slash_command": "/coach-recognition-writer",
+          "skill_md_path": "plugins/athletics-extracurricular/skills/coach-recognition-writer/SKILL.md",
+          "example_path": "plugins/athletics-extracurricular/skills/coach-recognition-writer/examples/cross-country-coach-banquet.md"
+        },
+        {
+          "name": "parent-meeting-script",
+          "display_name": "Parent Meeting Script",
+          "description": "Drafts a season-start parent meeting script covering team philosophy, state-athletic-association eligibility, academic eligibility, code of conduct, attendance, injury and concussion protocols, and communication expectations. Use when a head coach, athletic director, or activity sponsor needs a documented script for the pre-season parent meeting required at most districts before the first contest.",
+          "when_to_use_summary": [
+            "Draft the parent meeting script for our girls' soccer pre-season meeting.",
+            "We need the head football coach's parent night script — incoming freshmen and returning players.",
+            "Write the cheer pre-season meeting script — academic eligibility and tryout policy."
+          ],
+          "slash_command": "/parent-meeting-script",
+          "skill_md_path": "plugins/athletics-extracurricular/skills/parent-meeting-script/SKILL.md",
+          "example_path": "plugins/athletics-extracurricular/skills/parent-meeting-script/examples/girls-soccer-pre-season.md"
+        }
+      ]
+    }
+  ]
+}
