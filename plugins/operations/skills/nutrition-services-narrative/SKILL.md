@@ -40,12 +40,12 @@ Optional:
 
 ## Process
 
-1. **Identify the program(s) and the reporting period.** Each program has its own regulatory home and its own recordkeeping rules. Do not mix programs in a single narrative section — name them separately even if the same kitchen serves multiple programs.
-2. **Pull the meal-count and participation data.** Federal claim reimbursement is paid on counts; the narrative explains them. Counts must reconcile to the claim submitted to the state administering agency.
-3. **Compute participation rates.** ADP / ADA for the period, broken down by eligibility category for NSLP and SBP. For CEP sites, do not report by eligibility category — report the Identified Student Percentage (ISP) and the multiplier-applied free / paid claiming percentages.
-4. **Capture disability meal accommodations as an aggregate.** Required by 7 C.F.R. § 210.10(m). Report the number of disability accommodation requests received, the number served, and the number pending — never by student name or by detail that would identify a student.
-5. **Surface operational drivers.** A 6-point drop in ADP is not a story; "two weeks of cafeteria HVAC failure shifted breakfast to grab-and-go in the gym" is the story.
-6. **Reconcile against the claim.** State whether the narrative numbers match what was claimed for the period. If they do not, explain.
+1. **Identify the program(s) and the reporting period.** Each program has its own regulatory home and its own recordkeeping rules. Do not mix programs in a single narrative section.
+2. **Pull the meal-count and participation data.** Federal reimbursement is paid on counts; the narrative explains them. Counts must reconcile to the claim submitted to the state administering agency.
+3. **Compute participation rates.** ADP / ADA for the period, broken down by eligibility category for NSLP and SBP. For CEP sites, do not report by eligibility category — report ISP and the multiplier-applied free / paid claiming percentages.
+4. **Capture disability meal accommodations as an aggregate.** Required by 7 C.F.R. § 210.10(m). Report counts of requests received, served, and pending — never by student name or identifying detail.
+5. **Surface operational drivers.** A 6-point drop in ADP is not a story; "two weeks of cafeteria HVAC failure shifted breakfast to grab-and-go in the gym" is.
+6. **Reconcile against the claim.** State whether the narrative numbers match what was claimed. If they do not, explain.
 7. **Sign and date.** Identify the SFA representative responsible.
 
 ## Output Format
@@ -125,23 +125,23 @@ Tone: factual, plain-language, audit-ready. Numbers first. Avoid student names a
 
 **AI use disclosure — federal context:** No federal AI-use disclosure is required on an internal child nutrition narrative. Recommended practice: maintain in the SFA file a notation that the draft was AI-assisted and reviewed by the SFA director or designee before submission.
 
-**FERPA (20 U.S.C. § 1232g and 34 C.F.R. Part 99):** Eligibility data and disability accommodation data are protected education records. Report counts and aggregates only. Never include student names, classroom identifiers, or other reasonably identifying detail.
+**FERPA (20 U.S.C. § 1232g and 34 C.F.R. Part 99):** Eligibility and disability-accommodation data are protected education records. Report counts and aggregates only — never student names, classroom identifiers, or other reasonably identifying detail.
 
-**NSLP — 7 C.F.R. Part 210:** Governs the National School Lunch Program. Meal-count, eligibility determination, civil-rights, and reporting requirements live here.
+**NSLP — 7 C.F.R. Part 210:** National School Lunch Program. Meal-count, eligibility determination, civil-rights, and reporting requirements live here.
 
-**SBP — 7 C.F.R. Part 220:** Governs the School Breakfast Program. Same compliance backbone as NSLP for participation and reporting.
+**SBP — 7 C.F.R. Part 220:** School Breakfast Program. Same compliance backbone as NSLP.
 
-**CACFP — 7 C.F.R. Part 226:** Governs the Child and Adult Care Food Program. At-risk afterschool meals served at school sites fall under Part 226, not NSLP.
+**CACFP — 7 C.F.R. Part 226:** Child and Adult Care Food Program. At-risk afterschool meals served at school sites fall under Part 226, not NSLP.
 
-**SFSP — 7 C.F.R. Part 225:** Governs the Summer Food Service Program. Sites and meal types differ from NSLP and must be reported separately.
+**SFSP — 7 C.F.R. Part 225:** Summer Food Service Program. Sites and meal types differ from NSLP and must be reported separately.
 
-**FFVP — 7 C.F.R. § 210.13–14 and state administering agency guidance:** Governs the Fresh Fruit and Vegetable Program. Operated separately from the NSLP meal pattern; produce served outside the lunch period to elementary students at eligible sites.
+**FFVP — 7 C.F.R. § 210.13–14 and state administering agency guidance:** Fresh Fruit and Vegetable Program. Produce served outside the lunch period to elementary students at eligible sites.
 
-**Disability meal accommodation — 7 C.F.R. § 210.10(m):** SFAs must make reasonable modifications to accommodate students with disabilities whose disability restricts their diet. A medical statement signed by a licensed health-care professional is required for accommodations outside the meal pattern.
+**Disability meal accommodation — 7 C.F.R. § 210.10(m):** SFAs must make reasonable modifications to accommodate students with a disability that restricts their diet. A signed medical statement from a licensed health-care professional is required for accommodations outside the meal pattern.
 
-**Civil rights — Title VI of the Civil Rights Act of 1964 (42 U.S.C. § 2000d et seq.) and USDA nondiscrimination policy:** All child nutrition programs are federally funded; civil rights apply to enrollment, application processing, and meal service.
+**Civil rights — Title VI (42 U.S.C. § 2000d et seq.) and USDA nondiscrimination policy:** All child nutrition programs are federally funded; civil rights apply to enrollment, application processing, and meal service.
 
-**Retention:** Federal child nutrition records must be retained three years after the end of the fiscal year to which they pertain, plus the current year, per 7 C.F.R. § 210.23(c) for NSLP (parallel rules apply across Parts 220, 225, 226). Records under audit must be retained until the audit is resolved.
+**Retention:** Federal child nutrition records — three years after the end of the fiscal year, plus the current year, per 7 C.F.R. § 210.23(c) for NSLP (parallel rules across Parts 220, 225, 226). Records under audit must be retained until the audit is resolved.
 
 ## References
 

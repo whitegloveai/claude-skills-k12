@@ -40,13 +40,13 @@ If the assessment includes ADA Title II accessibility findings, the district's A
 
 ## Process
 
-1. **Confirm the scope.** Single campus, multi-campus, or districtwide. Confirm whether the FCA covers all components or only a subset (e.g., roof-only, mechanical-only).
+1. **Confirm the scope.** Single campus, multi-campus, or districtwide; full FCA or component-specific (roof-only, mechanical-only).
 2. **Capture the building profile.** Year built, square footage, last major renovation, FCI overall.
-3. **Walk through each component.** Use the standard component list (site, envelope, roofing, structural, mechanical, electrical, plumbing, life safety, interior finishes, technology infrastructure, ADA). For each: condition rating, remaining useful life in years, projected replacement cost, projected year of replacement.
-4. **Surface ADA Title II accessibility findings separately.** ADA findings are not a routine line item. Cite 42 U.S.C. § 12131 et seq. and 28 C.F.R. Part 35. Distinguish program-access deficiencies (the district can resolve through scheduling or alternate-location service) from physical-barrier deficiencies (which require capital work).
-5. **Surface environmental health and safety findings separately.** Asbestos (AHERA — 15 U.S.C. § 2641 et seq. and 40 C.F.R. Part 763), lead in drinking water (state administering agency and federal program where applicable), indoor air quality, mold, radon, and PCBs.
-6. **Prioritize and total.** Critical / High / Medium / Low. Show year-one capital need and five-year capital need.
-7. **Tie to the long-range plan.** Identify which items are funded in the current bond / current operating budget, which are planned for a future bond, and which are unfunded.
+3. **Walk through each component.** Site, envelope, roofing, structural, mechanical, electrical, plumbing, life safety, interior finishes, technology infrastructure, ADA. For each: condition rating, remaining useful life, projected replacement cost, projected year.
+4. **Surface ADA Title II findings separately.** Cite 42 U.S.C. § 12131 et seq. and 28 C.F.R. Part 35. Distinguish program-access deficiencies (resolvable through scheduling or alternate-location service) from physical-barrier deficiencies (which require capital work).
+5. **Surface environmental health and safety findings separately.** Asbestos (AHERA — 15 U.S.C. § 2641 et seq. and 40 C.F.R. Part 763), lead in drinking water, indoor air quality, mold, radon, PCBs.
+6. **Prioritize and total.** Critical / High / Medium / Low. Show year-one and five-year capital need.
+7. **Tie to the long-range plan.** Identify items funded in the current bond, in the operating budget, planned for a future bond, or unfunded.
 8. **Sign and date.** Identify the facilities director and the assessor.
 
 ## Output Format
@@ -125,17 +125,17 @@ Tone: factual, plain-language, board-ready. Numbers and component ratings carry 
 
 **AI use disclosure — federal context:** No federal AI-use disclosure is required on an internal facilities condition report. Recommended practice: maintain in the operations file a notation that the draft was AI-assisted and reviewed by the facilities director and the ADA coordinator (if ADA findings are present) before circulation.
 
-**ADA Title II (42 U.S.C. § 12131 et seq. and 28 C.F.R. Part 35):** Public school districts are public entities. Programs, services, and activities must be readily accessible. Existing facilities have a program-access standard; new construction and alterations have a higher accessibility standard. ADA findings in this document should be reviewed by the district ADA coordinator before public release.
+**ADA Title II (42 U.S.C. § 12131 et seq. and 28 C.F.R. Part 35):** Public school districts are public entities. Programs, services, and activities must be readily accessible. Existing facilities have a program-access standard; new construction and alterations have a higher accessibility standard. ADA findings should be reviewed by the district ADA coordinator before public release.
 
-**AHERA — Asbestos Hazard Emergency Response Act (15 U.S.C. § 2641 et seq. and 40 C.F.R. Part 763):** Districts must maintain an asbestos management plan, conduct six-month periodic surveillance, and conduct three-year re-inspections. Asbestos status should be referenced in any FCA.
+**AHERA (15 U.S.C. § 2641 et seq. and 40 C.F.R. Part 763):** Districts must maintain an asbestos management plan, conduct six-month periodic surveillance, and complete three-year re-inspections. Reference asbestos status in any FCA.
 
-**Lead in drinking water:** Federal program (state administering agency varies; some states operate under 42 U.S.C. § 300j-24 or state statute). Most-recent sampling and results should be referenced.
+**Lead in drinking water:** Federal program with state administering agency variation (some states operate under 42 U.S.C. § 300j-24 or state statute). Reference most-recent sampling and results.
 
-**Environmental health and safety (general — EPA and state environmental agency):** Indoor air quality, mold, radon, PCBs, and underground storage tanks fall under federal and state environmental authorities.
+**Environmental health and safety (EPA and state environmental agency):** Indoor air quality, mold, radon, PCBs, and underground storage tanks fall under federal and state environmental authorities.
 
-**FERPA (20 U.S.C. § 1232g and 34 C.F.R. Part 99):** Generally not applicable to facilities reports — this is a buildings document, not a student-records document. Be cautious if the report references room-by-room use that could identify specific students (e.g., a self-contained classroom).
+**FERPA (20 U.S.C. § 1232g and 34 C.F.R. Part 99):** Generally not applicable — this is a buildings document. Be cautious if the report references room-by-room use that could identify specific students (e.g., a self-contained classroom).
 
-**Retention:** Facilities condition assessments are typically retained for the life of the facility plus seven years per state records retention schedule. Bond-related capital records have a separate (longer) retention rule.
+**Retention:** FCAs are typically retained for the life of the facility plus seven years per state schedule. Bond-related capital records have separate, longer retention.
 
 ## References
 

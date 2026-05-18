@@ -68,7 +68,7 @@ Re:  Request for Accommodation under the Americans with Disabilities Act
 
 Dear [Mr./Ms./Mx. Lastname]:
 
-Thank you for raising this matter. Pine Ridge ISD takes its
+Thank you for raising this matter. [District name] takes its
 responsibilities under the Americans with Disabilities Act seriously and
 is committed to engaging in the interactive process with you to identify
 a reasonable accommodation that allows you to perform the essential

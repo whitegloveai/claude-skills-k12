@@ -41,13 +41,13 @@ If the action affects a student whose IEP includes transportation, the special e
 
 ## Process
 
-1. **Classify the action.** New route / route change / consolidation / stop addition / stop relocation / route elimination. Each has different downstream compliance touchpoints; consolidation and elimination are the highest-risk categories.
-2. **State the operational driver in one sentence.** Plain language. "Enrollment in the Stoneridge subdivision grew from 12 to 47 eligible riders between fall and spring count, and the current Route 14 cannot absorb the additional stops within the 45-minute tier window."
-3. **Surface IDEA Part B related-services implications.** If any rider has transportation in their IEP, flag explicitly. The route change cannot be implemented in a way that alters the IEP-defined service (door-to-door, lift-equipped vehicle, monitor, ride-time ceiling) without the IEP team. 20 U.S.C. § 1411 et seq. and 34 C.F.R. Part 300; transportation as a related service at 34 C.F.R. § 300.34(c)(16).
-4. **Surface McKinney-Vento implications.** If any rider is identified as homeless under 42 U.S.C. § 11434a, the district must continue to provide transportation to and from the school of origin if in the student's best interest, even if the residence changes or the geographic zone changes. 42 U.S.C. § 11432(g)(1)(J). The route change must accommodate, not abandon, school-of-origin transportation.
-5. **Surface Title VI / language-access implications.** If the affected stops serve a community with meaningful LEP presence, communication about the change (notice, stop location, time) must be provided in a language families can understand. 42 U.S.C. § 2000d et seq.
-6. **Show the operational math.** Old route run time, new run time, miles, fuel, driver hours, projected ridership. One small table beats three paragraphs.
-7. **Document community input** (if any has occurred) and the planned notice period.
+1. **Classify the action.** New route / route change / consolidation / stop addition / stop relocation / route elimination. Consolidation and elimination are the highest-risk categories.
+2. **State the operational driver in one sentence.** Plain language. Enrollment, development, bell schedule, driver capacity, safety, on-time performance.
+3. **Surface IDEA Part B related-services implications.** If any rider has transportation in their IEP, flag explicitly. The route change cannot alter IEP-defined service (door-to-door, lift-equipped vehicle, monitor, ride-time ceiling) without the IEP team. 20 U.S.C. § 1411 et seq.; 34 C.F.R. Part 300; transportation as a related service at 34 C.F.R. § 300.34(c)(16).
+4. **Surface McKinney-Vento implications.** If any rider is identified as homeless under 42 U.S.C. § 11434a, the district must continue school-of-origin transportation when in the student's best interest, even across a residence or zone change. 42 U.S.C. § 11432(g)(1)(J). The route must accommodate, not abandon, school-of-origin transportation.
+5. **Surface Title VI / language-access implications.** Where affected stops serve a community with meaningful LEP presence, change notices must be provided in a language families can understand. 42 U.S.C. § 2000d et seq.
+6. **Show the operational math.** Old vs. new run time, miles, fuel, driver hours, projected ridership. One small table beats three paragraphs.
+7. **Document community input** (if any) and the planned notice period.
 8. **State the recommended decision and effective date.**
 
 ## Output Format
@@ -124,15 +124,15 @@ Tone: matter-of-fact, operational, board-ready. One page is plenty for routine c
 
 **AI use disclosure — federal context:** No federal AI-use disclosure is required on an internal transportation memo. Recommended practice: maintain in the operations file a notation that the draft was AI-assisted and reviewed by the transportation director before circulation.
 
-**FERPA (20 U.S.C. § 1232g and 34 C.F.R. Part 99):** This memo is an operational record. If it references a specific student (by name or by reasonably identifiable details), it becomes an education record and must be handled accordingly. Default to using counts and stop identifiers, not student names.
+**FERPA (20 U.S.C. § 1232g and 34 C.F.R. Part 99):** This memo is an operational record. If it references a specific student (by name or reasonably identifying detail), it becomes an education record. Default to counts and stop identifiers, not student names.
 
 **IDEA Part B (20 U.S.C. § 1411 et seq. and 34 C.F.R. Part 300):** Transportation is a related service under 34 C.F.R. § 300.34(c)(16) when included in a student's IEP. Route changes cannot alter IEP-defined service without the IEP team.
 
-**McKinney-Vento Homeless Assistance Act (42 U.S.C. § 11431 et seq.):** School-of-origin transportation is required when in the student's best interest, including across geographic zone changes — 42 U.S.C. § 11432(g)(1)(J). The McKinney-Vento liaison must be consulted on any route change that affects an identified student.
+**McKinney-Vento (42 U.S.C. § 11431 et seq.):** School-of-origin transportation is required when in the student's best interest, including across geographic zone changes — 42 U.S.C. § 11432(g)(1)(J). The McKinney-Vento liaison must be consulted on any route change affecting an identified student.
 
-**Title VI of the Civil Rights Act of 1964 (42 U.S.C. § 2000d et seq.):** Meaningful communication with LEP families requires that change notices be provided in a language families can understand.
+**Title VI (42 U.S.C. § 2000d et seq.):** Meaningful communication with LEP families requires that change notices be provided in a language families can understand.
 
-**Retention:** Filed in the transportation operations record per district records retention schedule. State student-transportation records schedules typically range from three to seven years.
+**Retention:** Filed in the transportation operations record per district schedule (typically three to seven years).
 
 ## References
 

@@ -220,7 +220,7 @@ Tone: plain language, parent-facing in tone but professional. Avoid acronyms on 
 
 ## Examples
 
-- See `examples/504-plan-type1-diabetes.md` for a worked example: an annual 504 plan for a 4th-grade student with Type 1 diabetes at a fictional Pine Ridge ISD elementary school.
+- See `examples/504-plan-type1-diabetes.md` for a worked example: an annual 504 plan for a 4th-grade student with Type 1 diabetes at a fictional elementary school.
 
 > **Advisory scaffolding — not legal advice. Review by the 504 coordinator and district counsel required.**
 

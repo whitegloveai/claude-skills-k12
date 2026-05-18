@@ -201,7 +201,7 @@ Tone: factual, neutral, trauma-aware. Avoid language that characterizes the fami
 
 ## Examples
 
-- See `examples/doubled-up-enrollment.md` for a worked example: doubled-up family enrollment at a fictional Pine Ridge ISD elementary school, mid-school-year transition.
+- See `examples/doubled-up-enrollment.md` for a worked example: doubled-up family enrollment at a fictional elementary school, mid-school-year transition.
 
 > **Advisory scaffolding — not legal advice. Review by the McKinney-Vento liaison and district counsel required.**
 

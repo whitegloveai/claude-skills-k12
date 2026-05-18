@@ -207,7 +207,7 @@ Tone: factual, neutral, trauma-aware. Use direct, plain language. Do not editori
 
 ## Examples
 
-- See `examples/student-to-student-intake.md` for a worked example: a Title IX intake at a fictional Pine Ridge ISD middle school for an alleged student-to-student incident.
+- See `examples/student-to-student-intake.md` for a worked example: a Title IX intake at a fictional middle school for an alleged student-to-student incident.
 
 > **Advisory scaffolding — not legal advice. Review by the Title IX coordinator and district counsel required.**
 

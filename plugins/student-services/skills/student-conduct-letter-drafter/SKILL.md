@@ -180,7 +180,7 @@ Tone: clear, neutral, factual. The letter is a record. Avoid loaded language abo
 
 ## Examples
 
-- See `examples/three-day-oss-letter.md` for a worked example: a three-day OSS notification letter for a 10th-grade fighting incident at a fictional Pine Ridge ISD high school.
+- See `examples/three-day-oss-letter.md` for a worked example: a three-day OSS notification letter for a 10th-grade fighting incident at a fictional high school.
 
 > **Advisory scaffolding — not legal advice. Review by district counsel required.**
 

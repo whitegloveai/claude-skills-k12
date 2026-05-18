@@ -40,13 +40,13 @@ If federal funds will be used, confirm the program is on any required state-appr
 
 ## Process
 
-1. **Frame the action being requested.** State plainly what the board is being asked to approve at this meeting (typically a contract authorization or formal adoption resolution) versus what is being presented for information only.
-2. **Reconstruct the process.** Document committee membership in role terms (teachers by grade, instructional coach, principal, parent, community member, central office) without naming individuals in the memo unless the district practice is to do so. Note the timeline, meeting count, and the rubric or scoring instrument used.
-3. **Summarize finalists.** For each finalist, state publisher, program name, edition, and the score or qualitative rating from the rubric. Keep this section concise — the board does not need the full review packet repeated.
-4. **Document standards alignment.** Identify the state standards framework (e.g., state ELA TEKS, Common Core where adopted, Next Generation Science Standards). Specify what percentage or which strands the recommended finalist fully addresses, partially addresses, and requires supplementation for. Be specific about supplements that staff will provide.
-5. **Equity review.** Address representation in texts and examples, accessibility features for students with disabilities (alt text, screen reader compatibility, large print), multilingual learner supports (Spanish-language materials where applicable, leveled supports), and the range of reading or skill levels the materials accommodate.
-6. **Cost.** Present year one and a 5- or 6-year total cost of ownership including consumables, online licenses, professional development, and replacement copies. Identify funding source(s) and federal funds if applicable. If federal funds are used, note Uniform Guidance applies (2 C.F.R. Part 200) and that the procurement followed district policy.
-7. **Implementation plan.** Describe rollout (single year vs. phased), summer PD, year-one coaching, materials delivery, and the first-year monitoring data the academic team will report back on.
+1. **Frame the action being requested.** State plainly what the board is being asked to approve at this meeting (typically a contract authorization or formal adoption resolution) versus what is for information only.
+2. **Reconstruct the process.** Document committee membership in role terms (teachers by grade, instructional coach, principal, parent, community member, central office) without naming individuals unless district practice is to do so. Note timeline, meeting count, and the scoring instrument used.
+3. **Summarize finalists.** For each, state publisher, program, edition, and rubric score or rating. Keep concise — the board does not need the full review packet repeated.
+4. **Document standards alignment.** Identify the state standards framework. Specify what the recommended finalist fully addresses, partially addresses, and requires supplementation for. Be specific about supplements that staff will provide.
+5. **Equity review.** Address representation, accessibility for students with disabilities (alt text, screen reader compatibility, large print), multilingual learner supports, and the range of reading or skill levels the materials accommodate.
+6. **Cost.** Present year one and a 5- or 6-year total cost of ownership including consumables, licenses, PD, and replacement copies. Identify funding source(s) and federal funds if applicable. If federal funds are used, note 2 C.F.R. Part 200 (Uniform Guidance) applies.
+7. **Implementation plan.** Describe rollout, summer PD, year-one coaching, materials delivery, and the first-year monitoring data the academic team will report back on.
 8. **Recommendation.** State the recommendation in a single sentence. The board should know what staff is asking them to do without searching.
 
 ## Output Format

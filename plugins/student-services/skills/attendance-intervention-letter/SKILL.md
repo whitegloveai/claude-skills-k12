@@ -216,7 +216,7 @@ Tone: matter-of-fact, partnering, non-blaming. The letter is read by a parent wh
 
 ## Examples
 
-- See `examples/tier-2-letter-grade-7.md` for a worked example: a Tier 2 intervention letter for a 7th-grade student at a fictional Pine Ridge ISD middle school, with state-specific (Texas) statutory context referenced in the file.
+- See `examples/tier-2-letter-grade-7.md` for a worked example: a Tier 2 intervention letter for a 7th-grade student at a fictional middle school, with state-specific (Texas) statutory context referenced in the file.
 
 > **Advisory scaffolding — not legal advice. Review by district counsel required.**
 

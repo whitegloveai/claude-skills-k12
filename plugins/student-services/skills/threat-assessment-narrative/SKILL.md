@@ -260,7 +260,7 @@ Tone: clinical, factual, neutral, trauma-aware. The narrative is a contemporaneo
 
 ## Examples
 
-- See `examples/low-risk-narrative-high-school.md` for a worked example: a low-risk threat assessment narrative for a 9th-grade student at a fictional Pine Ridge ISD high school whose remark in art class prompted the assessment.
+- See `examples/low-risk-narrative-high-school.md` for a worked example: a low-risk threat assessment narrative for a 9th-grade student at a fictional high school whose remark in art class prompted the assessment.
 
 > **Advisory scaffolding — not legal advice. Review by district counsel required.**
 

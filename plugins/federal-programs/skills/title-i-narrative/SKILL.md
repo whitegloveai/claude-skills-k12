@@ -10,7 +10,7 @@ description: Drafts a Title I Part A program narrative for the LEA plan or the T
 ## When to Use
 
 - "Draft the Title I needs-assessment section for the LEA plan."
-- "Write the schoolwide-program narrative for Aurora Heights Elementary."
+- "Write the schoolwide-program narrative for [campus]."
 - "We need the parent and family engagement section under § 1116 for the LEA plan."
 - "Pull together the Title I Part A section of the consolidated application narrative for state submission."
 - "Refresh the targeted-assistance narrative for [campus] — we're moving back below 40 percent poverty."

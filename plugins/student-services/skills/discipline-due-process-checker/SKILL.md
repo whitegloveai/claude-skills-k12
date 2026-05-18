@@ -153,7 +153,7 @@ Tone: matter-of-fact, audit-style, neutral. The output is internal documentation
 
 ## Examples
 
-- See `examples/short-term-suspension-check.md` for a worked example: a three-day OSS due process check for a 10th-grade fighting incident at a fictional Pine Ridge ISD high school.
+- See `examples/short-term-suspension-check.md` for a worked example: a three-day OSS due process check for a 10th-grade fighting incident at a fictional high school.
 
 > **Advisory scaffolding — not legal advice. Review by district counsel required.**
 

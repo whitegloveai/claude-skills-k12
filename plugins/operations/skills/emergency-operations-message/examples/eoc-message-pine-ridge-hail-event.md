@@ -65,6 +65,9 @@ Cc:                     Superintendent; Board Liaison; Pine Ridge County
    None at this time. No students transported to medical care. No
    reunification activation required. Routine attendance and dismissal
    data remain in campus information systems under normal access controls.
+   FERPA health-or-safety emergency exception under 34 C.F.R. § 99.36 was
+   not triggered; no student-identifiable information has been disclosed
+   to police, fire, or EMS in connection with this incident.
 
 7. NEXT OPERATIONAL PERIOD AND NEXT BRIEFING
    Next operational period: 2200 April 22 to 0600 April 23
@@ -77,6 +80,21 @@ Cc:                     Superintendent; Board Liaison; Pine Ridge County
    Radio: D-1
    Time of signing: 1800 April 22, 2026
 ```
+
+---
+
+**Companion external communications (handled separately, not in this message):**
+
+- Parent-facing message will be drafted using the `crisis-comms-template` skill
+  in the communications plugin. PIO will release the parent message no later
+  than 1900 April 22 in English and Spanish, by automated phone call, SMS, and
+  campus-app push.
+- Board liaison will draft the brief to trustees using the `cabinet-briefing-memo`
+  skill in the superintendent plugin.
+
+The EOC operational message above is internal traffic only. It is shareable with
+the county emergency manager under the existing mutual-aid MOU and is logged in
+the EOC operational message log per the district records retention schedule.
 
 ---
 
