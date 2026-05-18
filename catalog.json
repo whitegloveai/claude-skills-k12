@@ -4,16 +4,55 @@
   "install_marketplace": "/plugin marketplace add whitegloveai/claude-skills-k12",
   "repo_url": "https://github.com/whitegloveai/claude-skills-k12",
   "plugin_count": 13,
-  "skill_count": 70,
+  "skill_count": 78,
   "plugins": [
     {
       "name": "special-education",
       "display_name": "Special Education",
-      "description": "Claude skills for special education in K-12 school districts. Built for special education directors, case managers, diagnosticians, LSSPs, speech-language pathologists, and IEP team members who carry the procedural-safeguards weight of IDEA Part B. Output here is paralegal-grade drafting; special education leadership and district counsel review everything before it leaves the office.",
+      "description": "Claude skills for special education in K-12 school districts. Built for special education directors, case managers, diagnosticians, LSSPs, BCBAs, speech-language pathologists, IEP team members, and the central-office staff who carry the procedural-safeguards weight of IDEA Part B. Output here is paralegal-grade drafting; special education leadership and district counsel review everything before it leaves the office.",
       "install_command": "/plugin install special-education@whitegloveai-k12",
-      "skill_count": 7,
+      "skill_count": 15,
       "icon": "special-education",
       "skills": [
+        {
+          "name": "behavior-intervention-plan-helper",
+          "display_name": "Behavior Intervention Plan Helper",
+          "description": "Drafts a Behavior Intervention Plan (BIP) following a Functional Behavior Assessment, structured around positive behavior support: target behavior, replacement behavior, antecedent strategies, teaching strategies, reinforcement, response procedures, crisis plan where applicable, data collection, and review schedule. Anchored to 34 C.F.R. § 300.530(f) (BIP requirement following a manifestation finding) and to the IEP team's affirmative obligation under 34 C.F.R. § 300.324(a)(2)(i) to consider positive behavioral interventions, supports, and other strategies for any student whose behavior impedes learning. Use when the IEP team is developing or revising a BIP from an FBA.",
+          "when_to_use_summary": [
+            "FBA is done. Draft the BIP.",
+            "We're updating the BIP after the most recent manifestation determination.",
+            "Behavior interfered with learning at the last IEP; team is adding a BIP. Walk us through."
+          ],
+          "slash_command": "/behavior-intervention-plan-helper",
+          "skill_md_path": "plugins/special-education/skills/behavior-intervention-plan-helper/SKILL.md",
+          "example_path": "plugins/special-education/skills/behavior-intervention-plan-helper/examples/bip-elopement-middle-school.md"
+        },
+        {
+          "name": "dispute-resolution-response",
+          "display_name": "Dispute Resolution Response",
+          "description": "Drafts the LEA's initial intake-level response to one of the three IDEA Part B dispute resolution pathways — mediation under 34 C.F.R. § 300.506, due-process complaint under 34 C.F.R. § 300.508 (and the resolution process at § 300.510), or state complaint under 34 C.F.R. §§ 300.151–153. Captures the procedural posture, the timeline implications, the LEA's initial position framing (without litigating the underlying dispute), and a clear referral statement directing the matter to district counsel. This skill produces an INITIAL INTAKE SUMMARY for special education leadership and district counsel — it does not produce a legal pleading, a hearing response, or a complaint investigation response. Use immediately upon receipt of a parent dispute resolution filing or written notice from the state.",
+          "when_to_use_summary": [
+            "We received a request for mediation from a parent. Walk us through the response.",
+            "Due-process complaint just arrived. Build the intake summary and the resolution meeting framing.",
+            "State complaint from the [State] Department of Education — draft the LEA's initial response framing for counsel."
+          ],
+          "slash_command": "/dispute-resolution-response",
+          "skill_md_path": "plugins/special-education/skills/dispute-resolution-response/SKILL.md",
+          "example_path": "plugins/special-education/skills/dispute-resolution-response/examples/due-process-intake-summary.md"
+        },
+        {
+          "name": "esy-eligibility-helper",
+          "display_name": "Esy Eligibility Helper",
+          "description": "Structures the IEP team's analysis of Extended School Year (ESY) eligibility under 34 C.F.R. § 300.106. Walks the team through the multi-factor ESY frameworks adopted across federal circuits — regression-recoupment, breakthrough opportunities, self-sufficiency, severity of disability, and the \"multiple-factors\" approach — with the controlling case-law citations and the LEA's evidence on each factor. Produces analytic scaffolding for the IEP team, not the eligibility determination — eligibility is the IEP team's individualized decision per § 300.106(a)(2). Use when the IEP team is preparing for an ESY eligibility discussion at the spring annual IEP or before a summer break.",
+          "when_to_use_summary": [
+            "Spring annual IEP coming up. Walk us through the ESY analysis.",
+            "Parent is asking about ESY. Help the team document the eligibility analysis.",
+            "Student had significant regression last summer. Build the ESY scaffold."
+          ],
+          "slash_command": "/esy-eligibility-helper",
+          "skill_md_path": "plugins/special-education/skills/esy-eligibility-helper/SKILL.md",
+          "example_path": "plugins/special-education/skills/esy-eligibility-helper/examples/esy-analysis-significant-regression.md"
+        },
         {
           "name": "evaluation-report-summarizer",
           "display_name": "Evaluation Report Summarizer",
@@ -26,6 +65,32 @@
           "slash_command": "/evaluation-report-summarizer",
           "skill_md_path": "plugins/special-education/skills/evaluation-report-summarizer/SKILL.md",
           "example_path": "plugins/special-education/skills/evaluation-report-summarizer/examples/fie-summary-pine-ridge.md"
+        },
+        {
+          "name": "functional-behavior-assessment-summary",
+          "display_name": "Functional Behavior Assessment Summary",
+          "description": "Drafts a Functional Behavior Assessment (FBA) summary report following a behavior assessment, structured around the antecedent-behavior-consequence (ABC) analysis and the hypothesized function of the behavior, anchored to 34 C.F.R. § 300.530(f) (FBA requirement when conduct is a manifestation of disability) and to positive behavior support literature. Captures definition of the target behavior, data sources, antecedents and setting events, consequences and maintaining factors, hypothesized function, and recommended next steps for the IEP team. Use when the LSSP, BCBA, or LEA designee has completed the FBA process and needs an IEP-team-ready summary that supports BIP development.",
+          "when_to_use_summary": [
+            "FBA data collection is done. Draft the summary for the IEP team.",
+            "Manifestation determination found the conduct was a manifestation. We need an updated FBA — draft the summary.",
+            "Behavior data has been gathered for three weeks. Synthesize the FBA report."
+          ],
+          "slash_command": "/functional-behavior-assessment-summary",
+          "skill_md_path": "plugins/special-education/skills/functional-behavior-assessment-summary/SKILL.md",
+          "example_path": "plugins/special-education/skills/functional-behavior-assessment-summary/examples/fba-elopement-middle-school.md"
+        },
+        {
+          "name": "iep-amendment-form",
+          "display_name": "Iep Amendment Form",
+          "description": "Drafts an IEP amendment using the without-meeting procedure under 34 C.F.R. § 300.324(a)(4) — documenting an agreed change to a current IEP that the parent and the LEA have agreed in writing not to convene an IEP team meeting for the purpose of making changes. Captures the agreed change, parties consulted, parent agreement on file, and a PWN-equivalent statement under 34 C.F.R. § 300.503. Surfaces explicitly when the amendment instead requires a meeting under § 300.324(a)(3) or a re-evaluation under § 300.303.",
+          "when_to_use_summary": [
+            "Parent and we agreed in writing to swap math services from pull-out to push-in. Draft the amendment.",
+            "Speech provider extended. Draft the amendment to reflect the change in service-provider title.",
+            "Family wants to drop the 1:1 paraprofessional service. Walk us through whether we can amend without meeting."
+          ],
+          "slash_command": "/iep-amendment-form",
+          "skill_md_path": "plugins/special-education/skills/iep-amendment-form/SKILL.md",
+          "example_path": "plugins/special-education/skills/iep-amendment-form/examples/amendment-related-service-change.md"
         },
         {
           "name": "iep-meeting-prep",
@@ -54,6 +119,45 @@
           "example_path": "plugins/special-education/skills/iep-narrative-reviewer/examples/annual-iep-review.md"
         },
         {
+          "name": "iep-progress-report-drafter",
+          "display_name": "Iep Progress Report Drafter",
+          "description": "Drafts the periodic IEP goal progress report required under 34 C.F.R. § 300.320(a)(3) — the parent-facing narrative of the student's progress on each annual IEP goal during the reporting cycle established in the IEP (typically aligned to the LEA's general education report-card schedule). Captures per-goal data, trend, and the team's projection of whether the student is on track to meet the annual goal by year-end. Use when the case manager or service provider is preparing the periodic progress report owed to parents per the IEP's stated reporting cadence.",
+          "when_to_use_summary": [
+            "Draft the Q1 IEP progress report for [student].",
+            "Build the end-of-semester IEP progress narrative — I have the data.",
+            "Run progress reports for my caseload this cycle."
+          ],
+          "slash_command": "/iep-progress-report-drafter",
+          "skill_md_path": "plugins/special-education/skills/iep-progress-report-drafter/SKILL.md",
+          "example_path": "plugins/special-education/skills/iep-progress-report-drafter/examples/q1-progress-report.md"
+        },
+        {
+          "name": "independent-educational-evaluation-response",
+          "display_name": "Independent Educational Evaluation Response",
+          "description": "Drafts the LEA's response to a parent's request for an Independent Educational Evaluation (IEE) at public expense under 34 C.F.R. § 300.502. Surfaces the LEA's two options without unnecessary delay — provide the IEE at public expense, or file a due-process complaint to defend the LEA's own evaluation. Captures the LEA's published IEE criteria, the parent's right to receive information about where an IEE may be obtained, and the procedural safeguards notice obligation. One of the most-litigated procedural moments in IDEA Part B practice — this skill produces an intake-level draft, not a final response. Use immediately upon receipt of any parent communication that requests an IEE or expresses disagreement with an LEA evaluation.",
+          "when_to_use_summary": [
+            "Parent emailed disagreeing with the FIE and asked for an IEE. Draft the LEA's response.",
+            "Mom called and asked who pays for an outside evaluation. Draft the IEE response letter.",
+            "Letter from parent's advocate requesting an IEE at public expense — draft."
+          ],
+          "slash_command": "/independent-educational-evaluation-response",
+          "skill_md_path": "plugins/special-education/skills/independent-educational-evaluation-response/SKILL.md",
+          "example_path": "plugins/special-education/skills/independent-educational-evaluation-response/examples/iee-response-fie-disagreement.md"
+        },
+        {
+          "name": "lre-determination-helper",
+          "display_name": "Lre Determination Helper",
+          "description": "Structures the IEP team's Least Restrictive Environment analysis under 34 C.F.R. §§ 300.114–117, walking the team through the placement continuum, the supplementary aids and services considered at each level, and the reasoning that supports the team's chosen placement (or supports a more restrictive placement only when less restrictive options would not provide FAPE). Produces analytic scaffolding, NOT a placement determination — placement is the IEP team's decision. Use when the team is preparing for a placement decision at an initial IEP, an annual review, a placement change discussion, or after a re-evaluation.",
+          "when_to_use_summary": [
+            "Initial IEP next week. Walk us through the LRE analysis.",
+            "Annual IEP and the team is discussing moving to resource. Build the LRE scaffold.",
+            "Parent is asking for a more restrictive placement. Help the team document the LRE analysis."
+          ],
+          "slash_command": "/lre-determination-helper",
+          "skill_md_path": "plugins/special-education/skills/lre-determination-helper/SKILL.md",
+          "example_path": "plugins/special-education/skills/lre-determination-helper/examples/lre-analysis-resource-to-co-teach.md"
+        },
+        {
           "name": "manifestation-determination-helper",
           "display_name": "Manifestation Determination Helper",
           "description": "Structures a manifestation determination review (MDR) under 34 C.F.R. § 300.530(e) determining whether a student's conduct subject to a disciplinary change of placement was caused by, or had a direct and substantial relationship to, the student's disability, or was the direct result of the LEA's failure to implement the IEP. Use when a student with a disability has been recommended for a disciplinary placement change exceeding 10 cumulative school days and the manifestation review must be convened within 10 school days.",
@@ -80,30 +184,30 @@
           "example_path": "plugins/special-education/skills/prior-written-notice-drafter/examples/pwn-decline-fba.md"
         },
         {
-          "name": "progress-monitoring-narrative",
-          "display_name": "Progress Monitoring Narrative",
-          "description": "Drafts the periodic progress-on-goals narrative required under 34 C.F.R. § 300.320(a)(3) reporting the student's progress toward each annual IEP goal and whether the progress is sufficient to enable achievement of the goal by year-end. Use at each grading period or other interval specified in the IEP to produce the family-facing progress report.",
+          "name": "procedural-safeguards-cover-letter",
+          "display_name": "Procedural Safeguards Cover Letter",
+          "description": "Drafts the cover letter that accompanies delivery of the Notice of Procedural Safeguards required by 34 C.F.R. § 300.504. Identifies which triggering event prompted delivery (initial referral or parent request for evaluation, first state-complaint or first due-process complaint in a school year, decision to make a disciplinary change of placement, or parent request) and offers the parent a plain-language entry point into the safeguards. Use when the case manager or campus designee is delivering the procedural safeguards notice and needs a brief, family-readable cover letter to accompany it.",
           "when_to_use_summary": [
-            "End of Q1 — draft the progress report on [student]'s IEP goals.",
-            "Mid-year IEP progress narrative. I have the data; write the narrative.",
-            "Build the progress reports for my caseload this grading period."
+            "Initial referral for evaluation — draft the procedural safeguards cover letter for the family.",
+            "We just received a state complaint. Draft the safeguards cover letter for the family this complaint concerns.",
+            "Manifestation determination upcoming. Send safeguards with a cover letter explaining why now."
           ],
-          "slash_command": "/progress-monitoring-narrative",
-          "skill_md_path": "plugins/special-education/skills/progress-monitoring-narrative/SKILL.md",
-          "example_path": "plugins/special-education/skills/progress-monitoring-narrative/examples/q1-progress-report.md"
+          "slash_command": "/procedural-safeguards-cover-letter",
+          "skill_md_path": "plugins/special-education/skills/procedural-safeguards-cover-letter/SKILL.md",
+          "example_path": "plugins/special-education/skills/procedural-safeguards-cover-letter/examples/safeguards-cover-initial-referral.md"
         },
         {
-          "name": "transition-plan-drafter",
-          "display_name": "Transition Plan Drafter",
-          "description": "Drafts the postsecondary transition section of the IEP required by 34 C.F.R. § 300.320(b) beginning not later than the first IEP in effect when the student turns 16 (or younger if the IEP team determines), including appropriate measurable postsecondary goals based on age-appropriate transition assessments and the transition services needed to assist the student in reaching those goals. Use when the IEP team is preparing the initial or annual transition section for a student in the transition age window.",
+          "name": "transition-plan-helper",
+          "display_name": "Transition Plan Helper",
+          "description": "Drafts the postsecondary transition plan sections of the IEP required by 34 C.F.R. § 300.320(b) (transition services in the IEP) and grounded in the transition-services definition at 34 C.F.R. § 300.43. Required beginning not later than the first IEP in effect when the student turns 16 (earlier in states whose law requires it). Produces measurable postsecondary goals in education/training, employment, and (where appropriate) independent living; the transition services and courses of study to reach those goals; participating-agency invitations under § 300.321(b); and the age-of-majority transfer-of-rights notice under § 300.520.",
           "when_to_use_summary": [
             "Student turning 16 next IEP. Draft the transition section.",
             "Annual IEP for a 17-year-old. Update the transition plan.",
             "Build the transition section based on the transition assessment we just finished."
           ],
-          "slash_command": "/transition-plan-drafter",
-          "skill_md_path": "plugins/special-education/skills/transition-plan-drafter/SKILL.md",
-          "example_path": "plugins/special-education/skills/transition-plan-drafter/examples/transition-plan-pine-ridge.md"
+          "slash_command": "/transition-plan-helper",
+          "skill_md_path": "plugins/special-education/skills/transition-plan-helper/SKILL.md",
+          "example_path": "plugins/special-education/skills/transition-plan-helper/examples/transition-plan-pine-ridge.md"
         }
       ]
     },

@@ -1,7 +1,7 @@
 {
   "name": "special-education",
-  "description": "Claude skills for special education in K-12 school districts. IEP prep and review, evaluation summaries, Prior Written Notices, manifestation determinations, transition plans, progress monitoring. IDEA Part B aligned with 34 C.F.R. Part 300; FERPA-safe.",
-  "version": "1.0.0",
+  "description": "Claude skills for special education in K-12 school districts. IEP prep, review, amendment, and progress reporting; evaluation summaries; Prior Written Notices; procedural safeguards delivery; manifestation determinations; FBAs and BIPs; transition planning; LRE and ESY analysis; IEE responses; dispute resolution intake. IDEA Part B aligned (20 U.S.C. § 1411 et seq. and 34 C.F.R. Part 300); FERPA-safe.",
+  "version": "1.1.0",
   "author": {
     "name": "WhitegloveAI",
     "email": "skills@whitegloveai.com",

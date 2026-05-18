@@ -1,6 +1,47 @@
 # Progress Tracker
 
-v1 build status. Updated as plugins and skills move through scaffold → authored → reviewed.
+Build status. Updated as plugins and skills move through scaffold → authored → reviewed.
+
+## v1.1.0 — Special-Education Expansion (current)
+
+Extends the special-education plugin from 7 to 15 skills and bumps the library total from 70 to 78 skills across 13 plugins. Special-education plugin moves to `v1.1.0`.
+
+**Scope of the change.** Authored 10 new SKILL.md files inside `plugins/special-education/skills/` and 10 paired worked examples. Two of the 10 new skills replace earlier-versioned counterparts; the obsolete skills were removed before the new ones were authored:
+
+- `iep-progress-report-drafter` (new) replaces `progress-monitoring-narrative` (removed)
+- `transition-plan-helper` (new) replaces `transition-plan-drafter` (removed)
+
+The other 8 are net-new to the library:
+
+- `iep-amendment-form` — without-meeting amendment under 34 C.F.R. § 300.324(a)(4); flags when a meeting under § 300.324(a)(3) is required instead.
+- `procedural-safeguards-cover-letter` — accompanies delivery of the safeguards notice under 34 C.F.R. § 300.504.
+- `functional-behavior-assessment-summary` — FBA summary report aligned to 34 C.F.R. § 300.530(f) and positive behavior support practice.
+- `behavior-intervention-plan-helper` — BIP development following an FBA, aligned to the IEP team obligation at 34 C.F.R. § 300.324(a)(2)(i).
+- `lre-determination-helper` — IEP team LRE placement analysis under 34 C.F.R. §§ 300.114–117 with circuit-specific test references (Daniel R.R., Roncker, Holland, Hartmann).
+- `esy-eligibility-helper` — ESY eligibility analysis under 34 C.F.R. § 300.106 with multi-factor framework references.
+- `independent-educational-evaluation-response` — LEA response to a parent IEE request under 34 C.F.R. § 300.502. Heavy litigation exposure; district counsel review required.
+- `dispute-resolution-response` — initial intake summary for mediation, due-process, and state-complaint filings under 34 C.F.R. §§ 300.151–153, 300.506, and 300.508.
+
+**Standards verification at v1.1.0 wrap.**
+
+- All 15 special-education SKILL.md files present ✓
+- All 15 worked examples present ✓
+- Advisory scaffolding disclaimer on 15 of 15 SKILL.md ✓
+- Federal citation hygiene — full code prefix on every authority cited ✓
+- Containment audit clean — Pine Ridge ISD held to `examples/` plus the `## Examples` bullet pointer at the bottom of each SKILL.md (matches the convention set in v1.0.0). One stray "Pine Ridge ISD" was found inside the Output Format template of the IEE-response SKILL.md and replaced with `[LEA name]` placeholder before commit.
+- WhitegloveAI footer on every SKILL.md ✓
+- `plugins/special-education/.claude-plugin/plugin.json` bumped to `1.1.0` ✓
+- `plugins/special-education/README.md` updated to list the 15 skills ✓
+- `catalog.json` regenerated — `plugin_count: 13`, `skill_count: 78` ✓
+
+**Cross-skill threads added in v1.1.0 examples.**
+
+- The `functional-behavior-assessment-summary` example and the `behavior-intervention-plan-helper` example anchor to the same fictional 7th-grade student (Westbridge MS) with documented elopement behavior — the FBA's hypothesized function flows directly into the BIP's replacement-behavior teaching and reinforcement plan.
+- The `independent-educational-evaluation-response` example threads the LEA's response to a parent disagreeing with the same March 2026 fictional FIE referenced in the v1.0.0 `evaluation-report-summarizer` example, demonstrating the IEE flow downstream of an LEA evaluation.
+
+---
+
+## v1 Reconciliation
 
 ## Status legend
 
